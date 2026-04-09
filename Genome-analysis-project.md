@@ -1,1 +1,1 @@
-Welcome to the - wiki!
+[Genome Analysis project plan](project-plan.pdf)
