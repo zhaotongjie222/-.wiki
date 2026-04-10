@@ -1,202 +1,255 @@
+# Project Plan: Adaptive Mechanisms of Enterococcus faecium E745 During Growth in Human Serum
 
-<html>
-<body>
-<!--StartFragment--><h1 data-section-id="1fb2ac9" data-start="75" data-end="170"><span role="text">Project Plan: Adaptive Mechanisms of <em data-start="114" data-end="136">Enterococcus faecium</em> E745 During Growth in Human Serum</span></h1>
-<hr data-start="172" data-end="175">
-<h2 data-section-id="o5wxjs" data-start="177" data-end="190"> Summary</h2>
-<p data-start="192" data-end="344">This analysis plan outlines a <strong data-start="222" data-end="261">standardized, reproducible workflow</strong> to replicate and validate the core findings of the original study, which combined:</p>
-<ul data-start="346" data-end="424">
-<li data-section-id="1uk7m0p" data-start="346" data-end="374">
-RNA sequencing (RNA-seq)
-</li>
-<li data-section-id="19yrl18" data-start="375" data-end="424">
-Transposon mutant library sequencing (Tn-seq)
-</li>
-</ul>
-<p data-start="426" data-end="561">The study focuses on identifying <strong data-start="459" data-end="483">fitness determinants</strong> of vancomycin-resistant <em data-start="508" data-end="520">E. faecium</em> (VRE) E745 during growth in human serum.</p>
-<ul data-start="563" data-end="702">
-<li data-section-id="10hx7j8" data-start="563" data-end="600">
-<strong data-start="565" data-end="581">Data source:</strong> ENA (PRJEB19025)
-</li>
-<li data-section-id="ng31gw" data-start="601" data-end="702">
-<strong data-start="603" data-end="612">Goal:</strong> Characterize metabolic and genetic adaptive mechanisms enabling survival in human serum
-</li>
-</ul>
-<hr data-start="704" data-end="707">
-<h2 data-section-id="1xpo5hc" data-start="709" data-end="751">1. Project Background &amp; Core Objectives</h2>
-<h3 data-section-id="7h7npi" data-start="753" data-end="771">1.1 Background</h3>
-<ul data-start="773" data-end="973">
-<li data-section-id="61onoa" data-start="773" data-end="870">
-<em data-start="775" data-end="787">E. faecium</em>:
-<ul data-start="791" data-end="870">
-<li data-section-id="l4a5ph" data-start="791" data-end="818">
-Commensal gut bacterium
-</li>
-<li data-section-id="14mk09i" data-start="821" data-end="870">
-Major cause of <strong data-start="838" data-end="870">hospital-acquired infections</strong>
-</li>
-</ul>
-</li>
-<li data-section-id="w9bc6y" data-start="871" data-end="973">
-Clade A-1 strains:
-<ul data-start="894" data-end="973">
-<li data-section-id="hp3vv3" data-start="894" data-end="927">
-Epidemic, multidrug-resistant
-</li>
-<li data-section-id="s4u7dh" data-start="930" data-end="973">
-Cause bloodstream infections (bacteremia)
-</li>
-</ul>
-</li>
-</ul>
-<p data-start="975" data-end="989">Key challenge:</p>
-<blockquote data-start="990" data-end="1060">
-<p data-start="992" data-end="1060">Human serum is nutrient-poor and immune-active → requires adaptation</p>
-</blockquote>
-<h3 data-section-id="rb06os" data-start="1062" data-end="1088">Original Study Methods</h3>
-<ul data-start="1090" data-end="1177">
-<li data-section-id="1rd9ob1" data-start="1090" data-end="1132">
-<strong data-start="1092" data-end="1103">RNA-seq</strong> → transcriptional response
-</li>
-<li data-section-id="r4do9h" data-start="1133" data-end="1177">
-<strong data-start="1135" data-end="1145">Tn-seq</strong> → gene essentiality screening
-</li>
-</ul>
-<h3 data-section-id="giag7b" data-start="1179" data-end="1195">Key Findings</h3>
-<ul data-start="1197" data-end="1379">
-<li data-section-id="73xer6" data-start="1197" data-end="1248">
-De novo <strong data-start="1207" data-end="1234">nucleotide biosynthesis</strong> is critical
-</li>
-<li data-section-id="89u2hq" data-start="1249" data-end="1306">
-<strong data-start="1251" data-end="1291">Carbohydrate metabolism (PTS system)</strong> is essential
-</li>
-<li data-section-id="1m2xctf" data-start="1307" data-end="1379">
-Validated using:
-<ul data-start="1328" data-end="1379">
-<li data-section-id="1q6ugj" data-start="1328" data-end="1347">
-In vitro assays
-</li>
-<li data-section-id="l08cti" data-start="1350" data-end="1379">
-Zebrafish infection model
-</li>
-</ul>
-</li>
-</ul>
-<hr data-start="1381" data-end="1384">
-<h3 data-section-id="6tsr70" data-start="1386" data-end="1409">1.2 Core Objectives</h3>
-<h4 data-start="1411" data-end="1436"> Primary Objective</h4>
-<ul data-start="1438" data-end="1565">
-<li data-section-id="101urmh" data-start="1438" data-end="1477">
-Replicate findings using PRJEB19025
-</li>
-<li data-section-id="1krazo3" data-start="1478" data-end="1565">
-Identify:
-<ul data-start="1492" data-end="1565">
-<li data-section-id="hqja3t" data-start="1492" data-end="1528">
-Serum-responsive genes (RNA-seq)
-</li>
-<li data-section-id="1j76p1o" data-start="1531" data-end="1565">
-Serum-essential genes (Tn-seq)
-</li>
-</ul>
-</li>
-</ul>
-<h4 data-start="1567" data-end="1595"> Secondary Objectives</h4>
-<ol data-start="1597" data-end="1795">
-<li data-section-id="1npik7d" data-start="1597" data-end="1660">
-Validate nucleotide biosynthesis &amp; carbohydrate metabolism
-</li>
-<li data-section-id="1d44m1f" data-start="1661" data-end="1707">
-Cross-validate RNA-seq and Tn-seq overlap
-</li>
-<li data-section-id="um2b7y" data-start="1708" data-end="1747">
-Analyze plasmid gene contributions
-</li>
-<li data-section-id="psp1s9" data-start="1748" data-end="1795">
-Build reproducible bioinformatics workflow
-</li>
-</ol>
-<hr data-start="1797" data-end="1800">
-<h2 data-section-id="7j60hd" data-start="1802" data-end="1843">2. Study Design &amp; Experimental Context</h2>
-<h3 data-section-id="onn1rp" data-start="1845" data-end="1855">Strain</h3>
-<ul data-start="1857" data-end="1979">
-<li data-section-id="1ovu3fk" data-start="1857" data-end="1878">
-<em data-start="1859" data-end="1871">E. faecium</em> E745
-</li>
-<li data-section-id="se6fj8" data-start="1879" data-end="1979">
-Features:
-<ul data-start="1893" data-end="1979">
-<li data-section-id="1iavdfo" data-start="1893" data-end="1910">
-vanA-type VRE
-</li>
-<li data-section-id="jx6pe4" data-start="1913" data-end="1937">
-Ampicillin-resistant
-</li>
-<li data-section-id="152mtkq" data-start="1940" data-end="1962">
-2.76 Mb chromosome
-</li>
-<li data-section-id="ks1nhf" data-start="1965" data-end="1979">
-6 plasmids
-</li>
-</ul>
-</li>
-</ul>
-<h3 data-section-id="1hb01uy" data-start="1981" data-end="2008">Experimental Conditions</h3>
-<div class="TyagGW_tableContainer"><div tabindex="-1" class="group TyagGW_tableWrapper flex flex-col-reverse w-fit">
-Condition | Description
--- | --
-Control | BHI rich medium
-Treatment | Heat-inactivated human serum
+________________________________________
 
-</div></div>
-<hr data-start="4957" data-end="4960">
-<h2 data-section-id="pgw10z" data-start="4962" data-end="4991">6. Critical Considerations</h2>
-<ol data-start="4993" data-end="5219">
-<li data-section-id="1dfosgc" data-start="4993" data-end="5024">
-Include all <strong data-start="5008" data-end="5022">6 plasmids</strong>
-</li>
-<li data-section-id="xmujlj" data-start="5025" data-end="5064">
-Handle <strong data-start="5035" data-end="5062">strand-specific RNA-seq</strong>
-</li>
-<li data-section-id="1t4mptb" data-start="5065" data-end="5106">
-Use <strong data-start="5072" data-end="5104">exact statistical thresholds</strong>
-</li>
-<li data-section-id="u05ddt" data-start="5107" data-end="5146">
-Apply <strong data-start="5116" data-end="5144">Tn-seq 3' filtering rule</strong>
-</li>
-<li data-section-id="1qrgvsb" data-start="5147" data-end="5182">
-Use full biological replicates
-</li>
-<li data-section-id="1dlqy1v" data-start="5183" data-end="5219">
-Focus on heat-inactivated serum
-</li>
-</ol>
-<hr data-start="5221" data-end="5224">
-<h2 data-section-id="sy81i6" data-start="5226" data-end="5253">7. Expected Deliverables</h2>
-<ul data-start="5255" data-end="5387">
-<li data-section-id="ypgoob" data-start="5255" data-end="5277">
-Snakemake workflow
-</li>
-<li data-section-id="12jkdh0" data-start="5278" data-end="5291">
-QC report
-</li>
-<li data-section-id="urys1a" data-start="5292" data-end="5317">
-DEG list + enrichment
-</li>
-<li data-section-id="508a8i" data-start="5318" data-end="5342">
-Tn-seq fitness genes
-</li>
-<li data-section-id="mt6nmx" data-start="5343" data-end="5370">
-Multi-omics integration
-</li>
-<li data-section-id="1oc17wq" data-start="5371" data-end="5387">
-Final report
-</li>
-</ul>
-<hr data-start="5389" data-end="5392">
-<h2 data-section-id="8oh9xl" data-start="5394" data-end="5409"> Reference</h2>
-<p data-start="5411" data-end="5483">Zhang X et al., 2017<br data-start="5431" data-end="5434">
-<em data-start="5434" data-end="5448">BMC Genomics</em><br data-start="5448" data-end="5451">
-DOI: 10.1186/s12864-017-4299-9</p><!--EndFragment-->
-</body>
-</html>
+## Summary
+
+This analysis plan outlines a standardized, reproducible workflow to replicate and validate the core findings of the original study, which combined RNA sequencing (RNA-seq) and transposon mutant library sequencing (Tn-seq) to identify fitness determinants of vancomycin-resistant Enterococcus faecium (VRE) E745 during growth in human serum. The plan leverages raw sequencing data deposited in the European Nucleotide Archive (ENA) under project accession PRJEB19025, and strictly aligns with the experimental design, statistical thresholds, and analytical methods of the original publication. The ultimate goal is to characterize the metabolic and genetic adaptive mechanisms that enable E. faecium E745 to survive and proliferate in human serum, a critical step in the pathogenesis of hospital-acquired enterococcal bloodstream infections.
+
+________________________________________
+
+## 1. Project Background & Core Objectives
+
+### 1.1 Background
+
+E. faecium is a commensal of the human gastrointestinal tract and a leading cause of multidrug-resistant hospital-acquired infections in immunocompromised patients. Clade A-1 epidemic strains, including the vancomycin-resistant clinical isolate E745, are the primary cause of enterococcal bacteremia, which is associated with high morbidity and mortality due to limited treatment options. To cause bloodstream infections, E. faecium must adapt to the nutrient-poor, immune-competent environment of human serum, yet the genetic and metabolic mechanisms underlying this adaptation were not fully characterized prior to the original study.
+
+The original study addressed this gap using two complementary high-throughput functional genomics approaches:
+
+1. RNA-seq: To profile genome-wide transcriptional changes of E. faecium E745 during exponential growth in rich medium (Brain Heart Infusion, BHI) versus human serum.  
+2. Tn-seq: To perform genome-wide screening of a mariner-based transposon mutant library to identify genes conditionally essential for growth in human serum.  
+
+Key original findings included the critical role of de novo nucleotide biosynthesis and carbohydrate metabolism (via phosphotransferase system, PTS) in serum adaptation and virulence, validated via in vitro growth assays and an in vivo zebrafish infection model.
+
+### 1.2 Core Objectives
+
+**Primary Objective**
+
+Replicate the core findings of the original study via reanalysis of PRJEB19025 sequencing data, and identify genes that are transcriptionally responsive and functionally required for E. faecium E745 growth in human serum.
+
+**Secondary Objectives**
+
+1. Validate the essentiality of purine/pyrimidine biosynthesis and carbohydrate metabolism pathways for serum adaptation.  
+2. Cross-validate the overlap between genes significantly upregulated in serum (RNA-seq) and genes required for serum fitness (Tn-seq).  
+3. Characterize the contribution of plasmid-encoded genes to serum growth, as 8 of the 37 identified fitness determinants were located on the 6 plasmids of E745.  
+4. Generate a fully documented, open-source, reproducible bioinformatics workflow for future functional genomics studies of E. faecium and other Gram-positive pathogens.  
+
+________________________________________
+
+## 2. Study Design & Experimental Context
+
+This analysis strictly follows the experimental design of the original study to ensure direct comparability of results:
+
+- Strain: E. faecium E745, a vanA-type vancomycin-resistant, ampicillin-resistant clinical isolate belonging to the epidemic clade A-1, with a closed 2,765,010 nt chromosome and 6 plasmids (9.3 kbp to 223.7 kbp).  
+
+- Experimental Conditions:  
+  - Control: Exponential growth in BHI rich medium.  
+  - Treatment: Growth in heat-inactivated human serum (primary analysis, as in the original study; native human serum for supplementary comparison).  
+
+- Sequencing Datasets: Whole-genome sequencing (WGS), strand-specific RNA-seq (3 biological replicates per condition), and Tn-seq (8 biological replicates per condition).  
+
+________________________________________
+
+## 3. Task Breakdown, Workflow & Timeline
+
+| Phase | Core Task | Estimated Timeline |
+|------|----------|------------------|
+| 1 | Data Acquisition, Quality Control & Preprocessing | 3–5 days |
+| 2 | Reference Genome Curation, Assembly & Functional Annotation | 5–7 days |
+| 3 | RNA-seq Differential Expression & Functional Enrichment Analysis | 7–10 days |
+| 4 | Tn-seq Fitness Determinant Identification & Statistical Analysis | 10–14 days |
+| 5 | Multi-omics Integration, Validation & Final Reporting | 5–7 days |
+
+---
+
+### 3.1 Phase 1: Data Acquisition, Quality Control & Preprocessing
+
+**Raw Data Quality Assessment:**  
+Perform comprehensive quality control using FastQC and aggregate results into a unified report with MultiQC. Key metrics include per-base sequence quality, adapter contamination, GC content distribution, sequence duplication levels, and overrepresented sequences.
+
+**Data Preprocessing & Trimming:**
+
+- For RNA-seq/WGS data: Use fastp to remove adapter sequences, trim low-quality bases (Phred score <20), filter short reads (<50 bp), and discard reads with >10% low-quality bases.  
+
+- For Tn-seq data: Use Cutadapt to first trim the mariner transposon-specific flanking sequences and MmeI restriction site motifs, then perform quality trimming as above to retain only high-quality genomic DNA fragments for insertion site mapping.  
+
+---
+
+### 3.2 Phase 2: Reference Genome Curation, Assembly & Functional Annotation
+
+1. **Reference Genome Curation:**
+
+   - Primary Approach: Directly download the complete, closed reference genome of E. faecium E745 from NCBI GenBank, including the full chromosome and all 6 plasmids.  
+
+   - Alternative De Novo Assembly Approach: For validation, perform hybrid assembly of the Illumina WGS data using Unicycler or SPAdes, and align the assembly to the published reference genome using BWA-MEM to confirm assembly accuracy and completeness.  
+
+2. **Functional Annotation:**
+
+   - Perform standardized genome annotation using Prokka, consistent with the original study, to predict CDS, rRNA, tRNA, and operon structures.  
+
+   - Use ResFinder to identify and annotate antibiotic resistance genes (including vanA, dfrG, msrC) to match the original study’s genomic characterization.  
+
+   - Generate a genome index for Bowtie2/STAR for downstream read alignment.  
+
+---
+
+### 3.3 Phase 3: RNA-seq Differential Expression & Functional Enrichment Analysis
+
+1. **Read Alignment & Quantification:**
+
+   - Align trimmed, strand-specific RNA-seq reads to the E745 reference genome chromosome + plasmids using Bowtie2), with parameters optimized for bacterial strand-specific RNA-seq data.  
+
+   - Use Samtools to filter mapped reads (mapping quality ≥30) and remove PCR duplicates.  
+
+   - Quantify gene-level read counts using featureCounts, and calculate RPKM for each gene, consistent with the original study.  
+
+2. **Differential Expression Analysis:**
+
+   - Use R with the DESeq2 or edgeR package to perform differential gene expression analysis between serum and BHI conditions, using 3 biological replicates per group.  
+
+   - Apply the exact statistical thresholds from the original study: significantly differentially expressed genes (DEGs) are defined as those with a Benjamini-Hochberg adjusted p-value (q-value) <0.001 and absolute fold change ≥2 (|log2FC| ≥1).  
+
+   - Validate the expression of the 8 genes used for qPCR validation in the original study, and confirm the correlation between our reanalyzed expression values and the original qPCR/RNA-seq results.  
+
+3. **Functional Enrichment Analysis:**
+
+   - Perform Gene Ontology (GO) and Kyoto Encyclopedia of Genes and Genomes (KEGG) pathway enrichment analysis using the R package clusterProfiler.  
+
+   - Prioritize enrichment of pathways highlighted in the original study, including de novo purine/pyrimidine nucleotide biosynthesis, carbohydrate metabolism, and PTS sugar transport.  
+
+   - Analyze differential expression of plasmid-encoded genes to identify transcripts associated with serum adaptation.  
+
+---
+
+### 3.4 Phase 4: Tn-seq Fitness Determinant Identification & Statistical Analysis
+
+1. **Insertion Site Mapping & Filtering:**
+
+   - Align trimmed Tn-seq reads to the E745 reference genome using Bowtie2, with strict parameters to retain only uniquely mapped reads (mapping quality ≥30).  
+
+   - Identify and annotate transposon insertion sites across the genome, using a 25-nt sliding window approach as in the original study.  
+
+   - Apply the original study’s critical filtering rule: discard insertions mapping to the 3' terminal 10% of a gene, as these insertions are unlikely to fully inactivate gene function.  
+
+2. **Fitness Quantification & Statistical Analysis:**
+
+   - Calculate normalized RPKM values for each gene in BHI and serum conditions, to account for differences in sequencing depth and gene length.  
+
+   - Perform statistical comparison of insertion read counts between BHI and serum groups using Cyber-T (the Bayesian statistical framework used in the original study) or the ESSENTIALS pipeline, with 8 biological replicates per condition.  
+
+   - Define serum fitness determinants as genes with a Benjamini-Hochberg adjusted p-value (q-value) <0.05 and a ≥2-fold reduction in mutant abundance in serum versus BHI (indicating the gene is required for optimal growth in serum).  
+
+   - Identify genes with negative fitness effects (increased mutant abundance in serum) for supplementary analysis, as reported in the original study.  
+
+3. **Validation of Core Hits:**
+
+   - Confirm the fitness defects of the 5 key mutants validated in the original study: pyrK_2, pyrF, purD, purH, and manY_2.  
+
+   - Verify the genomic location (chromosome vs. plasmid) of all identified fitness determinants, consistent with the original study’s findings.  
+
+---
+
+### 3.5 Phase 5: Multi-omics Integration, Validation & Final Reporting
+
+1. **Multi-omics Cross-Validation:**
+
+   - Identify the overlap between genes significantly upregulated in serum (RNA-seq) and genes identified as conditionally essential for serum growth (Tn-seq), to prioritize high-confidence adaptive determinants (e.g., purD, purH, purL as in the original study).  
+
+   - Integrate DEGs and fitness determinants into core metabolic pathways, with a focus on nucleotide biosynthesis and carbohydrate uptake/metabolism.  
+
+2. **Data Visualization:**
+
+   - Generate publication-quality visualizations, including:  
+
+     - Volcano plots for RNA-seq DEGs and Tn-seq fitness values.  
+     - Manhattan plots of Tn-seq insertion fitness across the E745 genome and plasmids.  
+     - Heatmaps of expression profiles for core fitness determinant genes.  
+     - Venn diagrams of overlapping genes between RNA-seq and Tn-seq datasets.  
+     - Genome browser tracks (IGV) of RNA-seq coverage and Tn-seq insertion sites for key gene clusters.  
+
+3. **Replication Validation:**
+
+   - Quantify the concordance between our reanalyzed results and the core findings of the original study, including the number of overlapping DEGs and fitness determinants, and the fold change correlation for key genes.  
+
+4. **Final Reporting:**
+
+   - Compile all results, methods, and validation into a comprehensive final report, with full documentation of all code, parameters, and analytical steps for full reproducibility.  
+
+________________________________________
+
+## 4. Full Sequencing Data Inventory (PRJEB19025)
+
+### 4.1 Whole Genome Sequencing (WGS)
+
+| Dataset Type | Strain | Run Accession | Description |
+|-------------|--------|--------------|------------|
+| Illumina WGS | E. faecium E745 | ERR1797969 | Paired-end short reads for genome assembly/validation |
+
+---
+
+### 4.2 RNA-seq Transcriptome Data
+
+| Experimental Condition | Biological Replicate | Run Accession |
+|----------------------|---------------------|--------------|
+| BHI Rich Medium (Control) | Rep 1 | ERR1801012 |
+| BHI Rich Medium (Control) | Rep 2 | ERR1801013 |
+| BHI Rich Medium (Control) | Rep 3 | ERR1801014 |
+| Human Serum (Treatment) | Rep 1 | ERR1801009 |
+| Human Serum (Treatment) | Rep 2 | ERR1801010 |
+| Human Serum (Treatment) | Rep 3 | ERR1801011 |
+
+---
+
+### 4.3 Tn-seq Transposon Library Data
+
+| Experimental Condition | Biological Replicates | Run Accession Range |
+|----------------------|----------------------|-------------------|
+| BHI Rich Medium (Control) | 8 replicates | ERR1800786 – ERR1800793 |
+| Human Serum (Treatment) | 8 replicates | ERR1800794 – ERR1800801 |
+
+________________________________________
+
+## 5. Bioinformatics Toolchain & Computational Environment
+
+### 5.1 software
+
+| Analysis Module | Tool Suite |
+|---------------|-----------|
+| Quality Control & Preprocessing | FastQC, MultiQC, fastp, Trimmomatic, Cutadapt |
+| Genome Assembly & Annotation | BWA-MEM, Samtools, Unicycler, SPAdes, Prokka, ResFinder, Bandage |
+| RNA-seq Analysis | Bowtie2, STAR, Rockhopper, featureCounts, DESeq2, edgeR, clusterProfiler, ggplot2 |
+| Tn-seq Analysis | Bowtie2, Samtools, ESSENTIALS, Bio-TrAnS, Cyber-T, Pandas, NumPy |
+| Visualization & Reporting | IGV, Circos, R Markdown, Quarto |
+
+________________________________________
+
+## 6. Critical Technical Considerations & Quality Checkpoints
+
+1. Plasmid Sequence Inclusion: The full 6-plasmid complement of E745 must be included in all reference genome alignments and analyses, as 8 of the 37 serum fitness determinants identified in the original study are plasmid-encoded. Exclusion of plasmids will result in the loss of critical findings.  
+
+2. Strand-Specific RNA-seq Handling: All RNA-seq alignment and quantification steps must use strand-specific parameters, as the original study generated strand-specific libraries, to avoid inaccurate gene expression quantification.  
+
+3. Statistical Threshold Consistency: The exact statistical thresholds from the original study must be applied (RNA-seq: q<0.001, |log2FC|≥1; Tn-seq: q<0.05, |log2FC|≥1) to ensure direct comparability of results.  
+
+4. Tn-seq Filtering Rules: Strict adherence to the 3' end 10% read filtering rule is required to eliminate false-positive fitness calls from non-inactivating transposon insertions.  
+
+5. Biological Replication: All statistical analyses must use the full set of biological replicates, to account for biological variability and match the original study’s experimental design.  
+
+6. Heat-Inactivated Serum Priority: The primary Tn-seq analysis will focus on heat-inactivated human serum datasets, consistent with the original study’s core findings, with native serum used for supplementary comparative analysis.  
+
+________________________________________
+
+## 7. Expected Deliverables
+
+1. A fully documented, open-source, reproducible Snakemake workflow for all analytical steps, with annotated code and parameter files.  
+2. A comprehensive quality control report for all sequencing datasets, including pre- and post-trimming metrics.  
+3. RNA-seq analysis results: full DEG list, functional enrichment reports, expression validation of key genes, and publication-ready visualizations.  
+4. Tn-seq analysis results: full list of serum fitness determinants, fitness score statistics, validation of core mutant hits, and genomic visualization of insertion sites.  
+5. A multi-omics integration report, including overlapping high-confidence adaptive genes, pathway-level analysis, and a formal comparison of replication results to the original study’s core findings.  
+6. A final summary report detailing the adaptive mechanisms of E. faecium E745 in human serum, with full methods, results, and discussion.  
+
+________________________________________
+
+## References
+
+Zhang X, de Maat V, Guzmán Prieto AM, et al. RNA-seq and Tn-seq reveal fitness determinants of vancomycin-resistant Enterococcus faecium during growth in human serum. BMC Genomics. 2017;18(1):893. doi:10.1186/s12864-017-4299-9
