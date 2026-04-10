@@ -101,7 +101,7 @@ Serum-essential genes (Tn-seq)
 </ul>
 </li>
 </ul>
-<h4 data-start="1567" data-end="1595">🎯 Secondary Objectives</h4>
+<h4 data-start="1567" data-end="1595"> Secondary Objectives</h4>
 <ol data-start="1597" data-end="1795">
 <li data-section-id="1npik7d" data-start="1597" data-end="1660">
 Validate nucleotide biosynthesis &amp; carbohydrate metabolism
