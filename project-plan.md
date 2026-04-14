@@ -177,41 +177,9 @@ Perform comprehensive quality control using FastQC and aggregate results into a 
 
 ________________________________________
 
-## 4. Full Sequencing Data Inventory (PRJEB19025)
+## 4. Bioinformatics Toolchain & Computational Environment
 
-### 4.1 Whole Genome Sequencing (WGS)
-
-| Dataset Type | Strain | Run Accession | Description |
-|-------------|--------|--------------|------------|
-| Illumina WGS | E. faecium E745 | ERR1797969 | Paired-end short reads for genome assembly/validation |
-
----
-
-### 4.2 RNA-seq Transcriptome Data
-
-| Experimental Condition | Biological Replicate | Run Accession |
-|----------------------|---------------------|--------------|
-| BHI Rich Medium (Control) | Rep 1 | ERR1801012 |
-| BHI Rich Medium (Control) | Rep 2 | ERR1801013 |
-| BHI Rich Medium (Control) | Rep 3 | ERR1801014 |
-| Human Serum (Treatment) | Rep 1 | ERR1801009 |
-| Human Serum (Treatment) | Rep 2 | ERR1801010 |
-| Human Serum (Treatment) | Rep 3 | ERR1801011 |
-
----
-
-### 4.3 Tn-seq Transposon Library Data
-
-| Experimental Condition | Biological Replicates | Run Accession Range |
-|----------------------|----------------------|-------------------|
-| BHI Rich Medium (Control) | 8 replicates | ERR1800786 – ERR1800793 |
-| Human Serum (Treatment) | 8 replicates | ERR1800794 – ERR1800801 |
-
-________________________________________
-
-## 5. Bioinformatics Toolchain & Computational Environment
-
-### 5.1 software
+### 4.1 software
 
 | Analysis Module | Tool Suite |
 |---------------|-----------|
@@ -223,7 +191,7 @@ ________________________________________
 
 ________________________________________
 
-## 6. Quality control
+## 5. Quality control
 
 1. Plasmid Sequence Inclusion: The full 6-plasmid complement of E745 must be included in all reference genome alignments and analyses, as 8 of the 37 serum fitness determinants identified in the original study are plasmid-encoded. Exclusion of plasmids will result in the loss of critical findings.  
 
@@ -239,7 +207,7 @@ ________________________________________
 
 ________________________________________
 
-## 7. Expected Deliverables
+## 6. Expected Deliverables
 
 1. A fully documented, open-source, reproducible Snakemake workflow for all analytical steps, with annotated code and parameter files.  
 2. A comprehensive quality control report for all sequencing datasets, including pre- and post-trimming metrics.  
