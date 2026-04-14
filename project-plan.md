@@ -223,7 +223,7 @@ ________________________________________
 
 ________________________________________
 
-## 6. Critical Technical Considerations & Quality Checkpoints
+## 6. Quality control
 
 1. Plasmid Sequence Inclusion: The full 6-plasmid complement of E745 must be included in all reference genome alignments and analyses, as 8 of the 37 serum fitness determinants identified in the original study are plasmid-encoded. Exclusion of plasmids will result in the loss of critical findings.  
 
