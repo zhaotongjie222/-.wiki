@@ -2,7 +2,7 @@
 
 ## 1. Project Overview & Objectives
 
-This project aims to replicate the findings of Zhang et al. (2017) regarding the fitness of vancomycin-resistant *E. faecium* E745 in human serum. Unlike the original study's reliance on a reference genome, this plan prioritizes a **de novo assembly** approach using PacBio long reads, followed by a robust RNA-seq differential expression analysis.
+This project aims to replicate the findings of Zhang et al. (2017) regarding the fitness of vancomycin-resistant *E. faecium* E745 in human serum. This plan prioritizes a **de novo assembly** approach using PacBio long reads, followed by a robust RNA-seq differential expression analysis.
 
 ### Core Objectives
 
