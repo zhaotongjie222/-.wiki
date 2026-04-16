@@ -17,28 +17,22 @@ This project aims to replicate the findings of Zhang et al. (2017) regarding the
 
 ## Phase 1: Reads Preprocessing & Quality Control
 
-Before assembly or alignment, the raw data must be cleaned to ensure high-quality downstream results.
-
 ### Steps
 
 - **Quality Assessment:** Use **FastQC** to evaluate raw Illumina and PacBio reads.  
 - **Trimming:** Use **Trimmomatic** for Illumina reads to remove adapters and filter by quality.  
-- **Post-Trim QC:** Re-run **FastQC** and aggregate results via **MultiQC** to confirm cleaning success.  
-
 ---
 
 ## Phase 2: Genome Assembly & Evaluation
 
-We will leverage long-read technology to resolve the complex plasmid structures of E745.
-
 ### Steps
 
-- **Assembly:** Use **Canu** or **Flye** for the initial PacBio assembly.  
-- **Polishing:** If Illumina data is available, use **Pilon** or **BCFtools** to correct small indels and SNPs in the long-read consensus.  
+- **Assembly:** Use **Flye** for the initial PacBio assembly.  
+- **Polishing:** Use **BCFtools** to correct small indels and SNPs in the long-read consensus.  
 - **Evaluation:**  
   - Use **QUAST** to generate assembly statistics.  
   - Use **MUMmerplot** to visualize assembly consistency.  
-  - Check completeness using **BUSCO** (Bacteria ODB10).  
+  - Check completeness using **BUSCO**.  
 
 ---
 
@@ -46,10 +40,9 @@ We will leverage long-read technology to resolve the complex plasmid structures 
 
 ### Steps
 
-- **Annotation:** Run **Prokka** for rapid prokaryotic annotation (CDS, tRNA, rRNA).  
+- **Annotation:** Run **Prokka** for rapid prokaryotic annotation.  
 - **Functional Enrichment:** Supplement Prokka with **eggNOG-mapper** for detailed COG/KEGG assignments.  
 - **Synteny Analysis:** Use **D-Genies** or **MUMmer** to compare the E745 assembly against a closely related clade A-1 genome (e.g., *E. faecium* Aus0004).  
-- **Orthology (Optional):** Use **OrthoFinder** to identify unique vs. core genes.  
 
 ---
 
@@ -59,7 +52,7 @@ This phase identifies the genomic response to human serum.
 
 ### Steps
 
-- **Alignment:** Align trimmed RNA-seq reads against the newly assembled E745 genome using **BWA** (preferred for bacterial transcriptomes).  
+- **Alignment:** Align trimmed RNA-seq reads against the newly assembled E745 genome using **BWA-MEM** .  
 - **Quantification:** Use **featureCounts** to generate a count matrix of reads per gene.  
 - **Differential Expression:** Perform analysis in **R** using **DESeq2**.  
 
@@ -85,39 +78,36 @@ This phase identifies the genomic response to human serum.
   - Pyrimidine metabolism  
   - Carbohydrate PTS transporters  
 
-(as identified in the original paper)
-
 ---
 
 ## 3. Estimated Timeline & Computational Resources (UPPMAX)
 
-| Task | Software | Estimated Time | Complexity |
-|------|----------|----------------|------------|
-| QC & Trimming | FastQC / Trimmomatic | ~1 hour | Low |
-| PacBio Assembly | Canu / Flye | ~3–5 hours | High |
-| Assembly Polishing | BCFtools | ~1.5 hours | Medium |
-| Evaluation | QUAST / MUMmer | < 30 mins | Low |
-| Annotation | Prokka | < 10 mins | Low |
-| RNA-Seq Mapping | BWA | ~30 mins | Medium |
-| Feature Counting | featureCounts | < 15 mins | Low |
-| DE Analysis | DESeq2 / rrvgo | ~1–2 hours | Medium |
+| Task | Software | Estimated Time |
+|------|----------|----------------|
+| QC & Trimming | FastQC / Trimmomatic | 1 hour |
+| PacBio Assembly | Canu / Flye | 3–5 hours |
+| Assembly Polishing | BCFtools | 1.5 hours | 
+| Evaluation | QUAST / MUMmer | 30 mins |
+| Annotation | Prokka | < 10 mins |
+| RNA-Seq Mapping | BWA | ~30 mins |
+| Feature Counting | featureCounts | 15 mins |
+| DE Analysis | DESeq2 / rrvgo | 1–2 hours |
 
 ---
 
-## 4. Software Toolchain Summary (Appendix I & II Integration)
+## 4. Software Toolchain Summary
 
-| Category | Primary Tool | Alternative / Secondary |
-|----------|--------------|--------------------------|
-| Reads QC | FastQC | MultiQC |
-| Preprocessing | Trimmomatic | - |
-| Assembly | Canu / Flye | SPAdes (Hybrid) |
-| Evaluation | QUAST | MUMmerplot / BUSCO |
-| Annotation | Prokka | eggNOG-mapper |
-| Alignment | BWA | - |
-| Quantification | featureCounts | - |
-| DE Analysis | DESeq2 | rrvgo |
-| Visualization | IGV | Artemis / D-Genies |
-
+| Category | Tool Name | 
+|----------|--------------|
+| Reads QC | FastQC |
+| Preprocessing | Trimmomatic |
+| Assembly | Canu / Flye |
+| Evaluation | QUAST | 
+| Annotation | Prokka |
+| Alignment | BWA |
+| Quantification | featureCounts |
+| DE Analysis | DESeq2 |
+| Visualization | IGV | 
 ---
 
 ## 5. Quality Control Measures
