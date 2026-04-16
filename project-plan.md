@@ -27,7 +27,7 @@ This project aims to replicate the findings of Zhang et al. (2017) regarding the
 
 ### Steps
 
-- **Assembly:** Use **Flye** for the initial PacBio assembly.  
+- **Assembly:** Use **Canu** for the initial PacBio assembly.  
 - **Polishing:** Use **BCFtools** to correct small indels and SNPs in the long-read consensus.  
 - **Evaluation:**  
   - Use **QUAST** to generate assembly statistics.  
@@ -85,7 +85,7 @@ This phase identifies the genomic response to human serum.
 | Task | Software | Estimated Time |
 |------|----------|----------------|
 | QC & Trimming | FastQC / Trimmomatic | 1 hour |
-| PacBio Assembly | Canu / Flye | 3–5 hours |
+| PacBio Assembly | Canu  | 3–5 hours |
 | Assembly Polishing | BCFtools | 1.5 hours | 
 | Evaluation | QUAST / MUMmer | 30 mins |
 | Annotation | Prokka | < 10 mins |
@@ -101,7 +101,7 @@ This phase identifies the genomic response to human serum.
 |----------|--------------|
 | Reads QC | FastQC |
 | Preprocessing | Trimmomatic |
-| Assembly | Canu / Flye |
+| Assembly | Canu |
 | Evaluation | QUAST | 
 | Annotation | Prokka |
 | Alignment | BWA |
