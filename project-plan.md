@@ -80,7 +80,7 @@ This phase identifies the genomic response to human serum.
 
 ---
 
-## 3. Estimated Timeline & Computational Resources (UPPMAX)
+## 3. Estimated Timeline and Computational Resources
 
 | Task | Software | Estimated Time |
 |------|----------|----------------|
@@ -95,7 +95,7 @@ This phase identifies the genomic response to human serum.
 
 ---
 
-## 4. Software Toolchain Summary
+## 4. Software
 
 | Category | Tool Name | 
 |----------|--------------|
