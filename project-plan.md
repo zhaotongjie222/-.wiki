@@ -2,14 +2,14 @@
 
 ## 1. Project Overview & Objectives
 
-This project aims to replicate the findings of Zhang et al. (2017) regarding the fitness of vancomycin-resistant *E. faecium* (VRE) E745 in human serum. Unlike the original study's reliance on a reference genome, this plan prioritizes a **de novo assembly** approach using PacBio long reads, followed by a robust RNA-seq differential expression analysis.
+This project aims to replicate the findings of Zhang et al. (2017) regarding the fitness of vancomycin-resistant *E. faecium* E745 in human serum. Unlike the original study's reliance on a reference genome, this plan prioritizes a **de novo assembly** approach using PacBio long reads, followed by a robust RNA-seq differential expression analysis.
 
 ### Core Objectives
 
-- **De Novo Assembly:** Generate a high-quality assembly of the E745 genome (chromosome and 6 plasmids) using PacBio reads.  
+- **De Novo Assembly:** Generate a high-quality assembly of the E745 genome using PacBio reads.  
 - **Genome Annotation:** Perform structural and functional annotation to identify metabolic pathways and resistance genes.  
 - **Comparative Genomics:** Conduct synteny analysis with closely related *E. faecium* strains to assess genomic architecture.  
-- **Transcriptomic Profiling:** Identify genes significantly differentially expressed (DEGs) in heat-inactivated human serum vs. BHI medium.  
+- **Transcriptomic Profiling:** Identify genes significantly differentially expressed in heat-inactivated human serum vs. BHI medium.  
 
 ---
 
@@ -22,7 +22,7 @@ Before assembly or alignment, the raw data must be cleaned to ensure high-qualit
 ### Steps
 
 - **Quality Assessment:** Use **FastQC** to evaluate raw Illumina and PacBio reads.  
-- **Trimming:** Use **Trimmomatic** for Illumina reads to remove adapters and filter by quality (`SLIDINGWINDOW:4:15`, `MINLEN:36`).  
+- **Trimming:** Use **Trimmomatic** for Illumina reads to remove adapters and filter by quality.  
 - **Post-Trim QC:** Re-run **FastQC** and aggregate results via **MultiQC** to confirm cleaning success.  
 
 ---
@@ -36,7 +36,7 @@ We will leverage long-read technology to resolve the complex plasmid structures 
 - **Assembly:** Use **Canu** or **Flye** for the initial PacBio assembly.  
 - **Polishing:** If Illumina data is available, use **Pilon** or **BCFtools** to correct small indels and SNPs in the long-read consensus.  
 - **Evaluation:**  
-  - Use **QUAST** to generate assembly statistics (N50, total length, GC%).  
+  - Use **QUAST** to generate assembly statistics.  
   - Use **MUMmerplot** to visualize assembly consistency.  
   - Check completeness using **BUSCO** (Bacteria ODB10).  
 
