@@ -19,31 +19,31 @@ This project aims to replicate the findings of Zhang et al. (2017) regarding the
 
 ### Steps
 
-- **Quality Assessment:** Use **FastQC** to evaluate raw Illumina and PacBio reads.  
-- **Trimming:** Use **Trimmomatic** for Illumina reads to remove adapters and filter by quality.  
+- **Quality Assessment:** Use **FastQC** to evaluate raw Illumina RNA-seq reads as in put.  
+- **Trimming:** Use **Trimmomatic** for Illumina reads to remove adapters and filter by quality which generate clean reads as out put.  
 ---
 
 ## Phase 2: Genome Assembly & Evaluation
 
 ### Steps
 
-- **Assembly:** Use **Canu** for the initial PacBio assembly.  
+- **Assembly:** Use **Canu** for the initial PacBio QC and assembly the input data is PacBio long reads for bacteria genome.  
 - **Polishing:** Use **BCFtools** to correct small indels and SNPs in the long-read consensus.  
 - **Evaluation:**  
   - Use **QUAST** to generate assembly statistics.  
   - Use **MUMmerplot** to visualize assembly consistency.  
   - Check completeness using **BUSCO**.  
-
+- **Output:** assembled fasta file, polished_genome.fasta, 
 ---
 
 ## Phase 3: Annotation & Synteny
 
 ### Steps
 
-- **Annotation:** Run **Prokka** for rapid prokaryotic annotation.  
+- **Annotation:** Run **Prokka** for rapid prokaryotic annotation use polished_genome.fasta as input.  
 - **Functional Enrichment:** Supplement Prokka with **eggNOG-mapper** for detailed COG/KEGG assignments.  
-- **Synteny Analysis:** Use **D-Genies** or **MUMmer** to compare the E745 assembly against a closely related clade A-1 genome (e.g., *E. faecium* Aus0004).  
-
+- **Synteny Analysis:** Use **D-Genies** or **MUMmer** to compare the E745 assembly against a closely related clade A-1 genome.  
+- **Output:** annotation.gff file
 ---
 
 ## Phase 4: RNA-Seq Analysis
@@ -52,10 +52,10 @@ This phase identifies the genomic response to human serum.
 
 ### Steps
 
-- **Alignment:** Align trimmed RNA-seq reads against the newly assembled E745 genome using **BWA-MEM** .  
+- **Alignment:** Align trimmed RNA-seq reads against the newly assembled E745 genome using **BWA-MEM** the in put file is Serum and BH RNA-seq fastq.  
 - **Quantification:** Use **featureCounts** to generate a count matrix of reads per gene.  
 - **Differential Expression:** Perform analysis in **R** using **DESeq2**.  
-
+- **Output:** bam/sam file, gene_counts, DE_results, GO_enrichment_results
 ### Thresholds
 
 - `q < 0.001`  
@@ -72,12 +72,12 @@ This phase identifies the genomic response to human serum.
 
 ### Steps
 
-- **GO Enrichment:** Use **rrvgo** to reduce redundancy in Gene Ontology terms and visualize enriched biological processes.  
+- **GO Enrichment:** Use **rrvgo** to reduce redundancy in Gene Ontology terms and visualize enriched biological processes in put are Tn-seq fastq file.  
 - **Pathway Mapping:** Map DEGs to **KEGG** pathways, focusing on:  
   - Purine metabolism  
   - Pyrimidine metabolism  
   - Carbohydrate PTS transporters  
-
+- **Output:** Bam file, insertion_sites, essential_genes
 ---
 
 ## 3. Estimated Timeline and Computational Resources
