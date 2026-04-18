@@ -108,9 +108,20 @@ This phase identifies the genomic response to human serum.
   - Pyrimidine metabolism  
   - Carbohydrate PTS transporters  
 - **Output:** Bam file, insertion_sites, essential_genes
+
+## Project Timeline
+
+### Phase 1 & 2 (April 18–19)
+
+### Phase 3 (Before April 21)
+
+### Phase 4 (April 22–24)
+
+### Phase 5 (April 25–28)
+
 ---
 
-## 3. Estimated Timeline and Computational Resources
+## 4. Estimated Timeline and Computational Resources
 
 | Task | Software | Estimated Time |
 |------|----------|----------------|
@@ -124,7 +135,7 @@ This phase identifies the genomic response to human serum.
 
 ---
 
-## 4. Software
+## 5. Software
 
 | Category | Tool Name | 
 |----------|--------------|
@@ -139,7 +150,7 @@ This phase identifies the genomic response to human serum.
 | Visualization | IGV | 
 ---
 
-## 5. Quality Control Measures
+## 6. Quality Control Measures
 
 - **Plasmid Recovery:** Ensure all 6 plasmids are represented in the final assembly; verify circularization where possible using **Bandage**.  
 - **Strand Orientation:** Ensure **BWA** and **featureCounts** settings respect the strand-specific nature of the library.  
