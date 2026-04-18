@@ -16,16 +16,15 @@ This project aims to replicate the findings of Zhang et al. (2017) regarding the
 
 ### 2.1 Directory Structure
 
-To ensure project reproducibility and clarity, a standardized directory hierarchy will be maintained on UPPMAX within the `genome_analyses/` root folder:
+- **raw_data/**: Original, read-only PacBio and Illumina FASTQ files. These will be accessed via symbolic links from the project directory /proj/uppmax2026-1-61/`.
 
-- **data/**: Contains all data files, further subdivided into:
-  - **raw_data/**: Original, read-only PacBio and Illumina FASTQ files. These will be accessed via symbolic links from the project directory `/proj/uppmax2026-1-61/` to save home directory space.
-  - **trimmed_data/**: Preprocessed and cleaned reads.
+- **wiki/**: Stores all bash scripts and R scripts used for analysis. Scripts will be numbered to reflect the order of execution.
 
-- **code/**: Stores all bash scripts and R scripts used for analysis. Scripts will be numbered to reflect the order of execution.
+- **RNA_result/**: Stores output files from RNA seq workflow
 
-- **analyses/**: Stores output files from each software tool, organized by phase.
+- **PacBio_result/**: Stores output files from PacBio workflow
 
+- **Analysis/**: Stores result from R script
 ---
 
 ### 2.2 Storage and Compression
