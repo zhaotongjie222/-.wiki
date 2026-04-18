@@ -12,8 +12,40 @@ This project aims to replicate the findings of Zhang et al. (2017) regarding the
 - **Transcriptomic Profiling:** Identify genes significantly differentially expressed in heat-inactivated human serum vs. BHI medium.  
 
 ---
+## 2. Data and Code Management
 
-## 2. Methodology & Workflow
+### 2.1 Directory Structure
+
+To ensure project reproducibility and clarity, a standardized directory hierarchy will be maintained on UPPMAX within the `genome_analyses/` root folder:
+
+- **data/**: Contains all data files, further subdivided into:
+  - **raw_data/**: Original, read-only PacBio and Illumina FASTQ files. These will be accessed via symbolic links from the project directory `/proj/uppmax2026-1-61/` to save home directory space.
+  - **trimmed_data/**: Preprocessed and cleaned reads.
+  - **metadata/**: Contains the `sample_information.csv` file with experimental details.
+
+- **code/**: Stores all bash scripts and R scripts used for analysis. Scripts will be numbered to reflect the order of execution.
+
+- **analyses/**: Stores output files from each software tool, organized by phase.
+
+---
+
+### 2.2 Storage and Compression
+
+- **UPPMAX Home Directory**: Small files, scripts, and final results will be stored here, staying within the 32 GB quota.
+
+- **Compression**: All large FASTQ and SAM/BAM files will be kept compressed in `.gz` format to optimize storage. Tools will be run using `zcat` or standard input pipes where direct `.gz` support is unavailable.
+
+---
+
+### 2.3 Version Control and Documentation
+
+- **GitHub Repository**: All scripts, small data files, and the project plan will be hosted on GitHub for version control. 
+- **GitHub Wiki**: The Wiki will serve as the primary research report. It will document:
+  - Project plan
+  - Detailed methods and software parameters used.
+  - Results and biological interpretations.
+
+## 3. Methodology & Workflow
 
 ## Phase 1: Reads Preprocessing & Quality Control
 
