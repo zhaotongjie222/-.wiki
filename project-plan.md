@@ -21,7 +21,6 @@ To ensure project reproducibility and clarity, a standardized directory hierarch
 - **data/**: Contains all data files, further subdivided into:
   - **raw_data/**: Original, read-only PacBio and Illumina FASTQ files. These will be accessed via symbolic links from the project directory `/proj/uppmax2026-1-61/` to save home directory space.
   - **trimmed_data/**: Preprocessed and cleaned reads.
-  - **metadata/**: Contains the `sample_information.csv` file with experimental details.
 
 - **code/**: Stores all bash scripts and R scripts used for analysis. Scripts will be numbered to reflect the order of execution.
 
