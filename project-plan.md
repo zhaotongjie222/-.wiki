@@ -28,12 +28,11 @@ This project aims to replicate the findings of Zhang et al. (2017) regarding the
 ### Steps
 
 - **Assembly:** Use **Canu** for the initial PacBio QC and assembly the input data is PacBio long reads for bacteria genome.  
-- **Polishing:** Use **BCFtools** to correct small indels and SNPs in the long-read consensus.  
 - **Evaluation:**  
   - Use **QUAST** to generate assembly statistics.  
   - Use **MUMmerplot** to visualize assembly consistency.  
   - Check completeness using **BUSCO**.  
-- **Output:** assembled fasta file, polished_genome.fasta, 
+- **Output:** assembled fasta file
 ---
 
 ## Phase 3: Annotation & Synteny
@@ -86,7 +85,6 @@ This phase identifies the genomic response to human serum.
 |------|----------|----------------|
 | QC & Trimming | FastQC / Trimmomatic | 1 hour |
 | PacBio Assembly | Canu  | 3–5 hours |
-| Assembly Polishing | BCFtools | 1.5 hours | 
 | Evaluation | QUAST / MUMmer | 30 mins |
 | Annotation | Prokka | < 10 mins |
 | RNA-Seq Mapping | BWA | ~30 mins |
