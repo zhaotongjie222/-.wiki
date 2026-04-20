@@ -69,7 +69,7 @@ This project aims to replicate the findings of Zhang et al. (2017) regarding the
 
 ### Steps
 
-- **Annotation:** Run **Prokka** for rapid prokaryotic annotation use polished_genome.fasta as input.  
+- **Annotation:** Run **Prokka** for rapid prokaryotic annotation use Assembled genome.fasta as input.  
 - **Functional Enrichment:** Supplement Prokka with **eggNOG-mapper** for detailed COG/KEGG assignments.  
 - **Synteny Analysis:** Use **D-Genies** or **MUMmer** to compare the E745 assembly against a closely related clade A-1 genome.  
 - **Output:** annotation.gff file
