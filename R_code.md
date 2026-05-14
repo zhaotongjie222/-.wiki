@@ -1,4 +1,4 @@
-# RNA-Seq Downstream Analysis (Phase 5)
+# Downstream Analysis
 
 This page details the statistical analysis and data visualization of the RNA-Seq count matrix using R. The goal of this phase is to identify differentially expressed genes (DEGs) when *Enterococcus faecium* E745 grows in human serum compared to the BH rich medium, and to evaluate their functional enrichment.
 
