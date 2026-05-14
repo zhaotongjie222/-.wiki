@@ -91,3 +91,34 @@ pheatmap(mat,
          filename="Heatmap_Top50.png", 
          width=7, height=9)
 ```
+## 3. GO and KEGG Functional Enrichment (GO_KEGG.R)
+To understand the biological processes associated with growth in human serum, the differentially expressed genes were mapped to functional terms annotated by eggNOG-mapper and visualized using clusterProfiler.
+```
+# Load required libraries
+library(clusterProfiler)
+library(ggplot2)
+library(rrvgo)
+
+# 1. Prepare DEG list
+# Extract upregulated genes in Serum
+up_genes <- rownames(subset(res_df, padj < 0.001 & log2FoldChange >= 1))
+
+# 2. Load eggNOG annotations (gene to GO / KEGG mapping)
+# Assuming you have extracted gene2go and gene2ko lists from eggNOG output
+gene2go <- read.table("../Pacbio/eggnog_output/gene2go.txt", header=FALSE, col.names=c("Gene", "GO"))
+gene2ko <- read.table("../Pacbio/eggnog_output/gene2ko.txt", header=FALSE, col.names=c("Gene", "KO"))
+
+# 3. GO Enrichment Analysis
+go_results <- enricher(up_genes, TERM2GENE=gene2go, pvalueCutoff=0.05)
+
+# Visualizing GO terms
+barplot(go_results, showCategory=15, title="GO Enrichment: Upregulated in Serum")
+ggsave("GO_named.pdf", width=10, height=8)
+
+# 4. KEGG Pathway Enrichment Analysis
+kegg_results <- enricher(up_genes, TERM2GENE=gene2ko, pvalueCutoff=0.05)
+
+# Visualizing KEGG pathways (Dotplot)
+dotplot(kegg_results, showCategory=15, title="KEGG Enrichment: Upregulated in Serum")
+ggsave("KEGG_dotplot.pdf", width=10, height=8)
+```
