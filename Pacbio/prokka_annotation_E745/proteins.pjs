@@ -1,0 +1,22 @@
+{
+  "version": "1.2",
+  "dbname": "proteins",
+  "dbtype": "Protein",
+  "db-version": 5,
+  "description": "/gorilla/home/tozh3226/wiki/Pacbio/reference/Aus0004/Aus0004_reference.fasta",
+  "number-of-letters": 3027337,
+  "number-of-sequences": 5,
+  "last-updated": "2026-04-22T14:58:00",
+  "number-of-volumes": 1,
+  "bytes-total": 3065187,
+  "bytes-to-cache": 3027543,
+  "files": [
+    "proteins.pdb",
+    "proteins.phr",
+    "proteins.pin",
+    "proteins.pot",
+    "proteins.psq",
+    "proteins.ptf",
+    "proteins.pto"
+  ]
+}

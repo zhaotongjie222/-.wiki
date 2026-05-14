@@ -1,0 +1,17 @@
+Starting FastQC and Trimmomatic pipeline for bh samples...
+Processing ERR1797972...
+TrimmomaticPE: Started with arguments:
+ -threads 2 /crex/proj/uppmax2026-1-61/Genome_Analysis/1_Zhang_2017/transcriptomics_data/RNA-Seq_BH/raw/ERR1797972_1.fastq.gz /crex/proj/uppmax2026-1-61/Genome_Analysis/1_Zhang_2017/transcriptomics_data/RNA-Seq_BH/raw/ERR1797972_2.fastq.gz /proj/uppmax2026-1-61/nobackup/work/tozh3226/Phase1_RNA/Trimmed_reads/ERR1797972_1.paired.fastq.gz /proj/uppmax2026-1-61/nobackup/work/tozh3226/Phase1_RNA/Trimmed_reads/ERR1797972_1.unpaired.fastq.gz /proj/uppmax2026-1-61/nobackup/work/tozh3226/Phase1_RNA/Trimmed_reads/ERR1797972_2.paired.fastq.gz /proj/uppmax2026-1-61/nobackup/work/tozh3226/Phase1_RNA/Trimmed_reads/ERR1797972_2.unpaired.fastq.gz ILLUMINACLIP:/adapters/TruSeq3-PE.fa:2:30:10 LEADING:20 TRAILING:20 SLIDINGWINDOW:4:20 MINLEN:50
+java.io.FileNotFoundException: /adapters/TruSeq3-PE.fa (No such file or directory)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:216)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:157)
+	at org.usadellab.trimmomatic.fasta.FastaParser.parse(FastaParser.java:54)
+	at org.usadellab.trimmomatic.trim.IlluminaClippingTrimmer.loadSequences(IlluminaClippingTrimmer.java:110)
+	at org.usadellab.trimmomatic.trim.IlluminaClippingTrimmer.makeIlluminaClippingTrimmer(IlluminaClippingTrimmer.java:71)
+	at org.usadellab.trimmomatic.trim.TrimmerFactory.makeTrimmer(TrimmerFactory.java:32)
+	at org.usadellab.trimmomatic.Trimmomatic.createTrimmers(Trimmomatic.java:59)
+	at org.usadellab.trimmomatic.TrimmomaticPE.run(TrimmomaticPE.java:552)
+	at org.usadellab.trimmomatic.Trimmomatic.main(Trimmomatic.java:80)
+Quality encoding detected as phred33
+[2026-04-28T14:40:21.048] error: *** JOB 5152880 ON p112 CANCELLED AT 2026-04-28T14:40:21 DUE to SIGNAL Terminated ***

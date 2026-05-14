@@ -1,0 +1,11 @@
+Starting eggNOG-mapper analysis...
+[31mDIAMOND database /sw/arch/eb/software/eggnog-mapper/2.1.12-foss-2024a/lib/python3.12/site-packages/data/eggnog_proteins.dmnd not present. Use download_eggnog_database.py to fetch it[0m
+
+eggNOG-mapper finished.
+Starting MUMmer synteny analysis...
+WARNING: deprecated switch x11, postscript, png, use -t,--terminalgnuplot 6.0 patchlevel 1
+Reading delta file /gorilla/home/tozh3226/wiki/Pacbio/E745_vs_ref.delta
+Writing plot files /gorilla/home/tozh3226/wiki/Pacbio/E745_vs_ref.fplot, /gorilla/home/tozh3226/wiki/Pacbio/E745_vs_ref.rplot
+Writing gnuplot script /gorilla/home/tozh3226/wiki/Pacbio/E745_vs_ref.gp
+Rendering plot /gorilla/home/tozh3226/wiki/Pacbio/E745_vs_ref.png
+MUMmer analysis finished.

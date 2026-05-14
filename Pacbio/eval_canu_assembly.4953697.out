@@ -1,0 +1,77 @@
+Lmod has detected the following error: The following module(s) are unknown:
+"quast/5.3.0"
+
+Please check the spelling or version number. Also try "module spider ..."
+It is also possible your cache file is out-of-date; it may help to try:
+  $ module --ignore_cache load "quast/5.3.0"
+
+Also make sure that all modulefiles written in TCL start with the string
+#%Module
+
+
+
+AUGUSTUS/3.5.0: A read-only config directory is at $AUGUSTUS_CONFIG_PATH. See 'module help AUGUSTUS/3.5.0' for guidance to create your own writable copy.
+BBMap/39.19: For improved speed, add 'usejni=t' to the command line of BBMap tools which support the use of the compiled jni C code.
+BUSCO/5.8.2: see 'module help BUSCO/5.8.2' for availability of lineage sets
+/var/spool/slurmd/job4953697/slurm_script: line 31: quast.py: command not found
+2026-04-18 18:03:43 INFO:	***** Start a BUSCO v5.8.2 analysis, current time: 04/18/2026 18:03:43 *****
+2026-04-18 18:03:43 INFO:	Configuring BUSCO with /sw/arch/eb/software/BUSCO/5.8.2-gfbf-2024a/config/config.ini
+2026-04-18 18:03:43 INFO:	Running genome mode
+2026-04-18 18:03:43 INFO:	Downloading information on latest versions of BUSCO data...
+2026-04-18 18:03:43 INFO:	Input file is /gorilla/home/tozh3226/E745_analysis_results/bacteria_canu_out/bacteria.contigs.fasta
+2026-04-18 18:03:43 INFO:	Running BUSCO using lineage dataset bacteria_odb10 (prokaryota, 2024-01-08)
+2026-04-18 18:03:43 INFO:	Running 1 job(s) on bbtools, starting at 04/18/2026 18:03:43
+2026-04-18 18:03:43 INFO:	Note: detected 96 virtual cores but NumExpr set to maximum of 64, check "NUMEXPR_MAX_THREADS" environment variable.
+2026-04-18 18:03:43 INFO:	Note: NumExpr detected 96 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 8.
+2026-04-18 18:03:43 INFO:	NumExpr defaulting to 8 threads.
+2026-04-18 18:03:43 INFO:	Note: detected 96 virtual cores but NumExpr set to maximum of 64, check "NUMEXPR_MAX_THREADS" environment variable.
+2026-04-18 18:03:43 INFO:	Note: NumExpr detected 96 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 8.
+2026-04-18 18:03:43 INFO:	NumExpr defaulting to 8 threads.
+2026-04-18 18:03:44 INFO:	[bbtools]	1 of 1 task(s) completed
+2026-04-18 18:03:44 INFO:	***** Run Prodigal on input to predict and extract genes *****
+2026-04-18 18:03:44 INFO:	Running Prodigal with genetic code 11 in single mode
+2026-04-18 18:03:44 INFO:	Running 1 job(s) on prodigal, starting at 04/18/2026 18:03:44
+2026-04-18 18:03:44 INFO:	Note: detected 96 virtual cores but NumExpr set to maximum of 64, check "NUMEXPR_MAX_THREADS" environment variable.
+2026-04-18 18:03:44 INFO:	Note: NumExpr detected 96 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 8.
+2026-04-18 18:03:44 INFO:	NumExpr defaulting to 8 threads.
+2026-04-18 18:03:47 INFO:	[prodigal]	1 of 1 task(s) completed
+2026-04-18 18:03:47 INFO:	Genetic code 11 selected as optimal
+2026-04-18 18:03:47 INFO:	***** Run HMMER on gene sequences *****
+2026-04-18 18:03:47 INFO:	Running 124 job(s) on hmmsearch, starting at 04/18/2026 18:03:47
+2026-04-18 18:03:48 INFO:	Note: detected 96 virtual cores but NumExpr set to maximum of 64, check "NUMEXPR_MAX_THREADS" environment variable.
+2026-04-18 18:03:48 INFO:	Note: NumExpr detected 96 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 8.
+2026-04-18 18:03:48 INFO:	NumExpr defaulting to 8 threads.
+2026-04-18 18:03:48 INFO:	Note: detected 96 virtual cores but NumExpr set to maximum of 64, check "NUMEXPR_MAX_THREADS" environment variable.
+2026-04-18 18:03:48 INFO:	Note: NumExpr detected 96 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 8.
+2026-04-18 18:03:48 INFO:	NumExpr defaulting to 8 threads.
+2026-04-18 18:03:48 INFO:	[hmmsearch]	13 of 124 task(s) completed
+2026-04-18 18:03:49 INFO:	[hmmsearch]	25 of 124 task(s) completed
+2026-04-18 18:03:50 INFO:	[hmmsearch]	38 of 124 task(s) completed
+2026-04-18 18:03:50 INFO:	[hmmsearch]	50 of 124 task(s) completed
+2026-04-18 18:03:51 INFO:	[hmmsearch]	63 of 124 task(s) completed
+2026-04-18 18:03:51 INFO:	[hmmsearch]	75 of 124 task(s) completed
+2026-04-18 18:03:52 INFO:	[hmmsearch]	87 of 124 task(s) completed
+2026-04-18 18:03:52 INFO:	[hmmsearch]	100 of 124 task(s) completed
+2026-04-18 18:03:53 INFO:	[hmmsearch]	112 of 124 task(s) completed
+2026-04-18 18:03:54 INFO:	[hmmsearch]	124 of 124 task(s) completed
+2026-04-18 18:03:54 INFO:	Results:	C:98.4%[S:96.8%,D:1.6%],F:1.6%,M:0.0%,n:124	   
+
+2026-04-18 18:03:54 INFO:	
+
+    ---------------------------------------------------
+    |Results from dataset bacteria_odb10               |
+    ---------------------------------------------------
+    |C:98.4%[S:96.8%,D:1.6%],F:1.6%,M:0.0%,n:124       |
+    |122    Complete BUSCOs (C)                        |
+    |120    Complete and single-copy BUSCOs (S)        |
+    |2    Complete and duplicated BUSCOs (D)           |
+    |2    Fragmented BUSCOs (F)                        |
+    |0    Missing BUSCOs (M)                           |
+    |124    Total BUSCO groups searched                |
+    ---------------------------------------------------
+2026-04-18 18:03:54 INFO:	BUSCO analysis done. Total running time: 11 seconds
+2026-04-18 18:03:54 INFO:	Results written in /gorilla/home/tozh3226/E745_analysis_results/busco_results
+2026-04-18 18:03:54 INFO:	For assistance with interpreting the results, please consult the userguide: https://busco.ezlab.org/busco_userguide.html
+
+2026-04-18 18:03:54 INFO:	Visit this page https://gitlab.com/ezlab/busco#how-to-cite-busco to see how to cite BUSCO
+Cwd.c: loadable library and perl binaries are mismatched (got handshake key 0xf380080, needed 0xed00080)

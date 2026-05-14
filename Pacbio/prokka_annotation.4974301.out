@@ -1,0 +1,14 @@
+prokka scripts are located in $EBROOTPROKKA/bin; databases are located in $EBROOTPROKKA/db
+[15:25:47] This is prokka 1.14.5
+[15:25:47] Written by Torsten Seemann <torsten.seemann@gmail.com>
+[15:25:47] Homepage is https://github.com/tseemann/prokka
+[15:25:47] Local time is Mon Apr 20 15:25:47 2026
+[15:25:47] You are tozh3226
+[15:25:47] Operating system is linux
+[15:25:47] You have BioPerl 1.7.8
+Argument "1.7.8" isn't numeric in numeric lt (<) at /sw/arch/eb/software/prokka/1.14.5-gompi-2024a/bin/prokka line 259.
+[15:25:47] System has 96 cores.
+[15:25:47] Will use maximum of 8 cores.
+[15:25:47] Annotating as >>> Bacteria <<<
+[15:25:47] 'bacteria.contigs.fasta' is not a readable non-empty FASTA file
+Annotation complete! Output file: prokka_annotation_E745/E745_ann.gff

@@ -1,0 +1,164 @@
+Starting fastp pipeline for bh samples...
+Processing ERR1797972...
+Detecting adapter sequence for read1...
+>Illumina TruSeq Adapter Read 1
+AGATCGGAAGAGCACACGTCTGAACTCCAGTCA
+
+Detecting adapter sequence for read2...
+>Illumina TruSeq Adapter Read 2
+AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT
+
+Read1 before filtering:
+total reads: 27078884
+total bases: 2707888400
+Q20 bases: 2661199004(98.2758%)
+Q30 bases: 2559082631(94.5047%)
+Q40 bases: 842300423(31.1054%)
+
+Read2 before filtering:
+total reads: 27078884
+total bases: 2707888400
+Q20 bases: 2600573519(96.037%)
+Q30 bases: 2478358690(91.5237%)
+Q40 bases: 874401039(32.2909%)
+
+Read1 after filtering:
+total reads: 23033857
+total bases: 2019023480
+Q20 bases: 2004884431(99.2997%)
+Q30 bases: 1945018966(96.3346%)
+Q40 bases: 732672008(36.2884%)
+
+Read2 after filtering:
+total reads: 23033857
+total bases: 2012669530
+Q20 bases: 1993426306(99.0439%)
+Q30 bases: 1922105022(95.5003%)
+Q40 bases: 774769941(38.4946%)
+
+Filtering result:
+reads passed filter: 46067714
+reads failed due to low quality: 8548
+reads failed due to too many N: 720
+reads failed due to too short: 8080786
+reads with adapter trimmed: 28996392
+bases trimmed due to adapters: 966437959
+
+Duplication rate: 36.8958%
+
+Insert size peak (evaluated by paired-end reads): 100
+
+JSON report: /proj/uppmax2026-1-61/nobackup/work/tozh3226/Phase1_RNA/fastp_reports/ERR1797972_fastp.json
+HTML report: /proj/uppmax2026-1-61/nobackup/work/tozh3226/Phase1_RNA/fastp_reports/ERR1797972_fastp.html
+
+fastp --thread 2 -i /crex/proj/uppmax2026-1-61/Genome_Analysis/1_Zhang_2017/transcriptomics_data/RNA-Seq_BH/raw/ERR1797972_1.fastq.gz -I /crex/proj/uppmax2026-1-61/Genome_Analysis/1_Zhang_2017/transcriptomics_data/RNA-Seq_BH/raw/ERR1797972_2.fastq.gz -o /proj/uppmax2026-1-61/nobackup/work/tozh3226/Phase1_RNA/Trimmed_reads/ERR1797972_1.paired.fastq.gz -O /proj/uppmax2026-1-61/nobackup/work/tozh3226/Phase1_RNA/Trimmed_reads/ERR1797972_2.paired.fastq.gz --detect_adapter_for_pe --cut_front --cut_tail --cut_window_size 4 --cut_mean_quality 20 --length_required 50 -h /proj/uppmax2026-1-61/nobackup/work/tozh3226/Phase1_RNA/fastp_reports/ERR1797972_fastp.html -j /proj/uppmax2026-1-61/nobackup/work/tozh3226/Phase1_RNA/fastp_reports/ERR1797972_fastp.json 
+fastp v1.0.1, time used: 341 seconds
+Processing ERR1797973...
+Detecting adapter sequence for read1...
+>Illumina TruSeq Adapter Read 1
+AGATCGGAAGAGCACACGTCTGAACTCCAGTCA
+
+Detecting adapter sequence for read2...
+>Illumina TruSeq Adapter Read 2
+AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT
+
+Read1 before filtering:
+total reads: 23953340
+total bases: 2395334000
+Q20 bases: 2357695357(98.4287%)
+Q30 bases: 2271220521(94.8185%)
+Q40 bases: 759428736(31.7045%)
+
+Read2 before filtering:
+total reads: 23953340
+total bases: 2395334000
+Q20 bases: 2308327686(96.3677%)
+Q30 bases: 2206101277(92.0999%)
+Q40 bases: 791753878(33.054%)
+
+Read1 after filtering:
+total reads: 20990240
+total bases: 1880206817
+Q20 bases: 1867181537(99.3072%)
+Q30 bases: 1811834773(96.3636%)
+Q40 bases: 679357118(36.132%)
+
+Read2 after filtering:
+total reads: 20990240
+total bases: 1874494232
+Q20 bases: 1857247124(99.0799%)
+Q30 bases: 1792232367(95.6115%)
+Q40 bases: 718504276(38.3306%)
+
+Filtering result:
+reads passed filter: 41980480
+reads failed due to low quality: 7426
+reads failed due to too many N: 604
+reads failed due to too short: 5918170
+reads with adapter trimmed: 22251287
+bases trimmed due to adapters: 718783481
+
+Duplication rate: 36.0828%
+
+Insert size peak (evaluated by paired-end reads): 100
+
+JSON report: /proj/uppmax2026-1-61/nobackup/work/tozh3226/Phase1_RNA/fastp_reports/ERR1797973_fastp.json
+HTML report: /proj/uppmax2026-1-61/nobackup/work/tozh3226/Phase1_RNA/fastp_reports/ERR1797973_fastp.html
+
+fastp --thread 2 -i /crex/proj/uppmax2026-1-61/Genome_Analysis/1_Zhang_2017/transcriptomics_data/RNA-Seq_BH/raw/ERR1797973_1.fastq.gz -I /crex/proj/uppmax2026-1-61/Genome_Analysis/1_Zhang_2017/transcriptomics_data/RNA-Seq_BH/raw/ERR1797973_2.fastq.gz -o /proj/uppmax2026-1-61/nobackup/work/tozh3226/Phase1_RNA/Trimmed_reads/ERR1797973_1.paired.fastq.gz -O /proj/uppmax2026-1-61/nobackup/work/tozh3226/Phase1_RNA/Trimmed_reads/ERR1797973_2.paired.fastq.gz --detect_adapter_for_pe --cut_front --cut_tail --cut_window_size 4 --cut_mean_quality 20 --length_required 50 -h /proj/uppmax2026-1-61/nobackup/work/tozh3226/Phase1_RNA/fastp_reports/ERR1797973_fastp.html -j /proj/uppmax2026-1-61/nobackup/work/tozh3226/Phase1_RNA/fastp_reports/ERR1797973_fastp.json 
+fastp v1.0.1, time used: 328 seconds
+Processing ERR1797974...
+Detecting adapter sequence for read1...
+>Illumina TruSeq Adapter Read 1
+AGATCGGAAGAGCACACGTCTGAACTCCAGTCA
+
+Detecting adapter sequence for read2...
+>Illumina TruSeq Adapter Read 2
+AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT
+
+Read1 before filtering:
+total reads: 23240177
+total bases: 2324017700
+Q20 bases: 2282094432(98.1961%)
+Q30 bases: 2194206613(94.4144%)
+Q40 bases: 729715670(31.3989%)
+
+Read2 before filtering:
+total reads: 23240177
+total bases: 2324017700
+Q20 bases: 2227937116(95.8658%)
+Q30 bases: 2119182970(91.1862%)
+Q40 bases: 740739718(31.8732%)
+
+Read1 after filtering:
+total reads: 20013608
+total bases: 1771687892
+Q20 bases: 1759390528(99.3059%)
+Q30 bases: 1707181819(96.3591%)
+Q40 bases: 644541642(36.3801%)
+
+Read2 after filtering:
+total reads: 20013608
+total bases: 1765472742
+Q20 bases: 1747478353(98.9808%)
+Q30 bases: 1681586354(95.2485%)
+Q40 bases: 665168587(37.6765%)
+
+Filtering result:
+reads passed filter: 40027216
+reads failed due to low quality: 7484
+reads failed due to too many N: 612
+reads failed due to too short: 6445042
+reads with adapter trimmed: 23438235
+bases trimmed due to adapters: 769234050
+
+Duplication rate: 32.9095%
+
+Insert size peak (evaluated by paired-end reads): 100
+
+JSON report: /proj/uppmax2026-1-61/nobackup/work/tozh3226/Phase1_RNA/fastp_reports/ERR1797974_fastp.json
+HTML report: /proj/uppmax2026-1-61/nobackup/work/tozh3226/Phase1_RNA/fastp_reports/ERR1797974_fastp.html
+
+fastp --thread 2 -i /crex/proj/uppmax2026-1-61/Genome_Analysis/1_Zhang_2017/transcriptomics_data/RNA-Seq_BH/raw/ERR1797974_1.fastq.gz -I /crex/proj/uppmax2026-1-61/Genome_Analysis/1_Zhang_2017/transcriptomics_data/RNA-Seq_BH/raw/ERR1797974_2.fastq.gz -o /proj/uppmax2026-1-61/nobackup/work/tozh3226/Phase1_RNA/Trimmed_reads/ERR1797974_1.paired.fastq.gz -O /proj/uppmax2026-1-61/nobackup/work/tozh3226/Phase1_RNA/Trimmed_reads/ERR1797974_2.paired.fastq.gz --detect_adapter_for_pe --cut_front --cut_tail --cut_window_size 4 --cut_mean_quality 20 --length_required 50 -h /proj/uppmax2026-1-61/nobackup/work/tozh3226/Phase1_RNA/fastp_reports/ERR1797974_fastp.html -j /proj/uppmax2026-1-61/nobackup/work/tozh3226/Phase1_RNA/fastp_reports/ERR1797974_fastp.json 
+fastp v1.0.1, time used: 303 seconds
+Pipeline complete for bh samples!

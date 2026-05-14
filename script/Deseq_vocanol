@@ -1,0 +1,108 @@
+library(DESeq2)
+library(DESeq2)
+countData <- read.table("/crex/proj/uppmax2026-1-61/nobackup/work/tozh3226/Phase1_RNA/Mapping/read_counts_matrix.txt", header=TRUE, row.names=1, skip=1)
+countData <- countData[, 6:ncol(countData)]
+colnames(countData) <- c("Serum_Sample", "BH_Sample") # 根据实际情况修改
+colData <- data.frame(
+  condition = factor(c("Serum", "BH")),
+  row.names = colnames(countData)
+)
+head(countData)
+colData <- data.frame(
+  condition = factor(c("Serum_Sample", "BH_Sample")),
+  row.names = colnames(countData)
+)
+library(DESeq2)
+countData <- read.table("/crex/proj/uppmax2026-1-61/nobackup/work/tozh3226/Phase1_RNA/Mapping/read_counts_matrix.txt", header=TRUE, row.names=1, skip=1)
+head(countData)
+countData <- countData[, 6:ncol(countData)]
+sample_names <- c("ERR1797969", "ERR1797970", "ERR1797971", "ERR1797972", "ERR1797973", "ERR1797974")
+colnames(countData) <- sample_names
+condition_group <- factor(c("Serum", "Serum", "Serum", "BH", "BH", "BH"))
+colData <- data.frame(
+  row.names = colnames(countData),
+  condition = condition_group
+)
+dds <- DESeqDataSetFromMatrix(countData = countData,
+                              colData = colData,
+                              design = ~ condition)
+dds <- DESeq(dds)
+res <- results(dds)
+summary(res)
+library(ggplot2)
+library(dplyr)
+library(tidyr)
+library(tibble)
+normalized_counts <- counts(dds, normalized = TRUE)
+res_df <- as.data.frame(res)
+top_genes <- res_df %>%
+  filter(!is.na(padj)) %>%     # 过滤掉可能的 NA
+  filter(padj < 0.05) %>%      # 筛选显著差异的基因
+  arrange(padj) %>%            # 按 padj 从小到大排序
+  head(50) %>%                 # 只取前 50 个
+  rownames()                   # 提取它们的基因名
+top_counts <- normalized_counts[top_genes, ]
+top_counts_z <- t(scale(t(top_counts)))
+heatmap_data <- as.data.frame(top_counts_z) %>%
+  rownames_to_column(var = "Gene") %>%
+  pivot_longer(cols = -Gene, names_to = "Sample", values_to = "Z_score")
+heatmap_plot <- ggplot(heatmap_data, aes(x = Sample, y = Gene, fill = Z_score)) +
+  geom_tile(color = "white", linewidth = 0.2) + 
+  # 经典红白蓝配色，中心点设为 0
+  scale_fill_gradient2(low = "#4575b4", mid = "white", high = "#d73027", midpoint = 0) +
+  theme_minimal() +
+  labs(title = "Heatmap of Top 50 DEGs (Serum vs BH)",
+       x = "Samples",
+       y = "Genes",
+       fill = "Expression\n(Z-score)") +
+  theme(axis.text.x = element_text(angle = 45, hjust = 1, face = "bold"),
+        axis.text.y = element_text(size = 6), # 基因较多，字号设为 6
+        plot.title = element_text(hjust = 0.5, face = "bold"),
+        panel.grid = element_blank()) # 移除默认背景网格线
+ggsave("/gorilla/home/tozh3226/wiki/script/Heatmap_Top50.png", plot = heatmap_plot, width = 6, height = 10, dpi = 300)
+library(ggrepel) # 新增：用于给图表添加不重叠文本标签的包
+res_df
+res_df <- res_df[!is.na(res_df$padj), ]
+res_df$Gene <- rownames(res_df)
+res_df <- res_df %>%
+  mutate(
+    Significance = case_when(
+      padj < 0.05 & log2FoldChange > 1 ~ "Up-regulated",
+      padj < 0.05 & log2FoldChange < -1 ~ "Down-regulated",
+      TRUE ~ "Not Significant"
+    )
+  )
+top_genes <- res_df %>%
+  filter(Significance != "Not Significant") %>%  # 必须是显著差异的基因
+  arrange(padj) %>%                              # 按 padj 从小到大排序
+  head(10)                                       # 取前 10 个（可按需修改，如改为 20）
+
+# 3. 使用 ggplot2 绘制火山图
+volcano_plot <- ggplot(res_df, aes(x = log2FoldChange, y = -log10(padj), color = Significance)) +
+  geom_point(alpha = 0.7, size = 1.5) +
+  scale_color_manual(values = c("Up-regulated" = "#d73027",      # 红色代表上调
+                                "Down-regulated" = "#4575b4",    # 蓝色代表下调
+                                "Not Significant" = "grey80")) + # 灰色代表不显著
+  geom_vline(xintercept = c(-1, 1), linetype = "dashed", color = "black", alpha = 0.5) +
+  geom_hline(yintercept = -log10(0.05), linetype = "dashed", color = "black", alpha = 0.5) +
+  
+  # 新增：使用 ggrepel 给筛选出的顶级基因添加标签
+  geom_text_repel(data = top_genes, 
+                  aes(label = Gene),
+                  size = 3.5,                 # 字体大小
+                  box.padding = 0.5,          # 文本框与点的间距
+                  point.padding = 0.5,        # 标签与数据点的间距
+                  max.overlaps = Inf,         # 允许最大重叠尝试次数
+                  color = "black",            # 字体颜色设为黑色使其更易读
+                  show.legend = FALSE) +      # 不在图例中显示标签标识
+                  
+  theme_minimal() +
+  labs(title = "Volcano Plot: Serum vs BH",
+       x = "Log2 Fold Change",
+       y = "-Log10 Adjusted P-value") +
+  theme(legend.position = "right",
+        plot.title = element_text(hjust = 0.5, face = "bold"))
+
+# 显示并保存图片
+print(volcano_plot)
+ggsave("/gorilla/home/tozh3226/wiki/script/Volcano_Plot.png", plot = volcano_plot, width = 8, height = 6, dpi = 300)

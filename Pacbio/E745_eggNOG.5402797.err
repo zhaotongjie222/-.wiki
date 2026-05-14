@@ -1,0 +1,8 @@
+[1;32mFunctional annotation of hits...[0m
+500 88.17155027389526 5.67 q/s (% mem usage: 15.60, % mem avail: 84.35)
+1000 124.96519160270691 8.00 q/s (% mem usage: 15.70, % mem avail: 84.32)
+1500 159.21583938598633 9.42 q/s (% mem usage: 15.60, % mem avail: 84.42)
+2000 204.16942882537842 9.80 q/s (% mem usage: 15.60, % mem avail: 84.38)
+2500 278.0337688922882 8.99 q/s (% mem usage: 15.60, % mem avail: 84.36)
+3000 309.0951249599457 9.71 q/s (% mem usage: 15.70, % mem avail: 84.35)
+3037 309.98472571372986 9.80 q/s (% mem usage: 15.70, % mem avail: 84.35)

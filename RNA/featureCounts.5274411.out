@@ -1,0 +1,92 @@
+
+        ==========     _____ _    _ ____  _____  ______          _____  
+        =====         / ____| |  | |  _ \|  __ \|  ____|   /\   |  __ \ 
+          =====      | (___ | |  | | |_) | |__) | |__     /  \  | |  | |
+            ====      \___ \| |  | |  _ <|  _  /|  __|   / /\ \ | |  | |
+              ====    ____) | |__| | |_) | | \ \| |____ / ____ \| |__| |
+        ==========   |_____/ \____/|____/|_|  \_\______/_/    \_\_____/
+	  v2.1.1
+
+//========================== featureCounts setting ===========================\\
+||                                                                            ||
+||             Input files : 6 BAM files                                      ||
+||                                                                            ||
+||                           ERR1797969.sorted.bam                            ||
+||                           ERR1797970.sorted.bam                            ||
+||                           ERR1797971.sorted.bam                            ||
+||                           ERR1797972.sorted.bam                            ||
+||                           ERR1797973.sorted.bam                            ||
+||                           ERR1797974.sorted.bam                            ||
+||                                                                            ||
+||             Output file : read_counts_matrix.txt                           ||
+||                 Summary : read_counts_matrix.txt.summary                   ||
+||              Paired-end : yes                                              ||
+||        Count read pairs : no                                               ||
+||              Annotation : E745_ann_rmovedd.gff (GTF)                       ||
+||      Dir for temp files : ./                                               ||
+||                                                                            ||
+||                 Threads : 2                                                ||
+||                   Level : meta-feature level                               ||
+||      Multimapping reads : not counted                                      ||
+|| Multi-overlapping reads : not counted                                      ||
+||   Min overlapping bases : 1                                                ||
+||                                                                            ||
+\\============================================================================//
+
+//================================= Running ==================================\\
+||                                                                            ||
+|| Load annotation file E745_ann_rmovedd.gff ...                              ||
+||    Features : 3158                                                         ||
+||    Meta-features : 3158                                                    ||
+||    Chromosomes/contigs : 12                                                ||
+||                                                                            ||
+|| Process BAM file ERR1797969.sorted.bam...                                  ||
+||    Paired-end reads are included.                                          ||
+||    The reads are assigned on the single-end mode.                          ||
+||    Total alignments : 44831809                                             ||
+||    Successfully assigned alignments : 26248926 (58.5%)                     ||
+||    Running time : 0.36 minutes                                             ||
+||                                                                            ||
+|| Process BAM file ERR1797970.sorted.bam...                                  ||
+||    Paired-end reads are included.                                          ||
+||    The reads are assigned on the single-end mode.                          ||
+||    Total alignments : 46098566                                             ||
+||    Successfully assigned alignments : 27742857 (60.2%)                     ||
+||    Running time : 0.37 minutes                                             ||
+||                                                                            ||
+|| Process BAM file ERR1797971.sorted.bam...                                  ||
+||    Paired-end reads are included.                                          ||
+||    The reads are assigned on the single-end mode.                          ||
+||    Total alignments : 46394654                                             ||
+||    Successfully assigned alignments : 26866326 (57.9%)                     ||
+||    Running time : 0.37 minutes                                             ||
+||                                                                            ||
+|| Process BAM file ERR1797972.sorted.bam...                                  ||
+||    Paired-end reads are included.                                          ||
+||    The reads are assigned on the single-end mode.                          ||
+||    Total alignments : 46099183                                             ||
+||    Successfully assigned alignments : 39543128 (85.8%)                     ||
+||    Running time : 0.37 minutes                                             ||
+||                                                                            ||
+|| Process BAM file ERR1797973.sorted.bam...                                  ||
+||    Paired-end reads are included.                                          ||
+||    The reads are assigned on the single-end mode.                          ||
+||    Total alignments : 42008986                                             ||
+||    Successfully assigned alignments : 36010758 (85.7%)                     ||
+||    Running time : 0.34 minutes                                             ||
+||                                                                            ||
+|| Process BAM file ERR1797974.sorted.bam...                                  ||
+||    Paired-end reads are included.                                          ||
+||    The reads are assigned on the single-end mode.                          ||
+||    Total alignments : 40054291                                             ||
+||    Successfully assigned alignments : 34347096 (85.8%)                     ||
+||    Running time : 0.33 minutes                                             ||
+||                                                                            ||
+|| Write the final count table.                                               ||
+|| Write the read assignment summary.                                         ||
+||                                                                            ||
+|| Summary of counting results can be found in file "read_counts_matrix.txt.  ||
+|| summary"                                                                   ||
+||                                                                            ||
+\\============================================================================//
+

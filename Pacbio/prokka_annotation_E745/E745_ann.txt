@@ -1,0 +1,6 @@
+organism: Enterococcus faecium strain 
+contigs: 12
+bases: 3177098
+CDS: 3158
+tRNA: 85
+tmRNA: 1
