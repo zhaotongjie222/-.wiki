@@ -124,7 +124,7 @@ This phase identifies the genomic response to human serum.
 
 | Task | Software | Estimated Time |
 |------|----------|----------------|
-| QC & Trimming | FastQC / Trimmomatic | 1 hour |
+| QC & Trimming | FastQC / Fastp | 1 hour |
 | PacBio Assembly | Canu  | 3–5 hours |
 | Evaluation | QUAST / MUMmer | 30 mins |
 | Annotation | Prokka | < 10 mins |
