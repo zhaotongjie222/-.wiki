@@ -1,4 +1,3 @@
-# RNA-Seq Upstream Analysis (Phase 4)
 
 This page details the upstream processing of the RNA-Seq data for *Enterococcus faecium* E745. The goal of this phase is to quantify gene expression under two conditions: human serum and Brain Heart Infusion (BH) rich medium.
 
