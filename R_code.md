@@ -20,4 +20,74 @@ raw_counts <- read.table("read_counts_matrix.txt", header=TRUE, row.names=1, com
 count_matrix <- raw_counts[, 6:ncol(raw_counts)]
 
 # Rename columns to match sample names
-colnames(count_matrix) <- c("Serum_1", "Serum_2", "Serum_
+colnames(count_matrix) <- c("Serum_1", "Serum_2", "Serum_3", "BH_1", "BH_2", "BH_3")
+
+# 2. Create experimental design metadata
+condition <- factor(c(rep("Serum", 3), rep("BH", 3)))
+colData <- data.frame(row.names = colnames(count_matrix), condition = condition)
+
+# 3. Construct DESeqDataSet and set reference level
+dds <- DESeqDataSetFromMatrix(countData = count_matrix, 
+                              colData = colData, 
+                              design = ~ condition)
+# Set BH as the control group
+dds$condition <- relevel(dds$condition, ref = "BH")
+
+# 4. Run DESeq2 pipeline
+dds <- DESeq(dds)
+res <- results(dds)
+
+# 5. Export results
+write.csv(as.data.frame(res), file="DESeq2_Serum_vs_BH_results.csv")
+
+```
+## 2. Data Visualization: Volcano Plot & Heatmap (Deseq_visual.R)
+To visually interpret the differential expression results, a Volcano plot was generated to highlight significantly altered genes (q < 0.001 and |log2FC| >= 1), and a Heatmap was generated for the top 50 most significant genes using variance stabilizing transformation (vst).
+```
+# Load required libraries
+library(ggplot2)
+library(pheatmap)
+
+# Load DESeq2 results
+res_df <- read.csv("DESeq2_Serum_vs_BH_results.csv", row.names=1)
+
+# ==========================================
+# 1. Volcano Plot
+# ==========================================
+# Define significance thresholds based on the project plan
+res_df$Significance <- "Not Sig"
+res_df$Significance[which(res_df$padj < 0.001 & res_df$log2FoldChange >= 1)] <- "Upregulated"
+res_df$Significance[which(res_df$padj < 0.001 & res_df$log2FoldChange <= -1)] <- "Downregulated"
+
+# Generate plot
+ggplot(res_df, aes(x=log2FoldChange, y=-log10(padj), color=Significance)) +
+  geom_point(alpha=0.8, size=1.5) +
+  scale_color_manual(values=c("blue", "grey", "red")) +
+  theme_minimal() +
+  labs(title="Volcano Plot: Serum vs BH", x="log2(Fold Change)", y="-log10(padj)") +
+  geom_vline(xintercept=c(-1, 1), linetype="dashed", color="black") +
+  geom_hline(yintercept=-log10(0.001), linetype="dashed", color="black")
+
+ggsave("Volcano_Plot.png", width=8, height=6, dpi=300)
+
+# ==========================================
+# 2. Heatmap of Top 50 DEGs
+# ==========================================
+# Get normalized counts (Variance Stabilizing Transformation)
+vsd <- vst(dds, blind=FALSE)
+
+# Extract top 50 significant genes sorted by adjusted p-value
+top50_genes <- rownames(res_df[order(res_df$padj), ])[1:50]
+mat <- assay(vsd)[top50_genes, ]
+
+# Scale matrix by rows (z-score) for better visualization
+mat <- mat - rowMeans(mat)
+
+# Generate Heatmap
+pheatmap(mat, 
+         annotation_col=colData, 
+         show_rownames=FALSE, 
+         cluster_cols=TRUE,
+         filename="Heatmap_Top50.png", 
+         width=7, height=9)
+```
