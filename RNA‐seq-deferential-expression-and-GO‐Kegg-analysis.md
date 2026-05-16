@@ -34,7 +34,7 @@ The table below summarizes the alignment and assignment status for the 6 samples
 
 * **Mapping Rate:** The number of unmapped reads is remarkably low (<500k per sample), confirming that the reference genome is highly accurate and closely matches the sequenced samples.
 * **Sequencing Depth:** Every sample has between **26 million and 39 million** successfully assigned reads. This extremely deep coverage provides massive statistical power for downstream Differential Expression (DE) analysis.
-* **The "NoFeatures" Anomaly:** Reads that mapped perfectly to the genome but did *not* land inside annotated genes show a severe polarization:
+* **The "NoFeatures" Anomaly:** Reads that mapped to the genome but did *not* land inside annotated genes show a severe polarization:
   * **Group 1 (969-971):** Generated ~17 million unassigned reads.
   * **Group 2 (972-974):** Generated only ~4 million unassigned reads.
   * *Analysis:* This stark difference strongly implies biological variation between the groups or a technical artifact .
@@ -50,12 +50,12 @@ Overall, the mapping and quantification phases were successful. We have generate
 ### 1. Volcano Plot: Differential Expression
 <img width="800" alt="Volcano_Plot_Labeled" src="https://github.com/user-attachments/assets/31d22402-e2aa-43c9-9cf4-62e943744f11" />
 
-The plot visualizes the magnitude and significance of gene expression changes between the two experimental groups. It clearly separates significantly upregulated and downregulated genes. The specifically labeled data points represent the core driver genes responsible for the bacterial response to the environmental change.
+The plot visualizes the magnitude and significance of gene expression changes between the two experimental groups. It clearly separates significantly upregulated and downregulated genes. The specifically labeled data points represent the core driver genes responsible for the bacterial response to the environmental change. the differential gene expression of the clinical isolate Enterococcus faecium E745 during exponential growth in human serum compared to rich BHI medium. The up-regulated genes (red dots) are primarily composed of the core de novo purine biosynthesis gene cluster—including purN, purH, purM, purD, purF, purC, purS, purL, and purQ —reflecting that human serum is a nutrient-restricted environment poor in nucleotide precursors. The bacterium must drastically up-regulate these genes to synthesize its own raw materials for DNA and RNA replication to successfully survive and proliferate within the bloodstream , which was functionally validated by transposon knockout experiments demonstrating that mutants of these purine genes (such as purD, purH, purL, purQ, and purC) exhibit severe growth impairments specifically in serum. Conversely, the down-regulated genes (blue dots) consist of lipid and cell membrane synthesis genes (the fab family and acpA) alongside alternative sugar metabolism genes (fruA_5, lacC_1, lacS). This down-regulation occurs because the bacterium experiences a much lower growth rate in serum than in rich BHI broth , prompting it to turn off energy-expensive membrane construction and remodeling pathways to conserve resources in a nutrient-poor environment. Furthermore, because free glucose is the primary carbohydrate available in appreciable amounts within human serum , the bacterium deactivates transport and metabolic machinery for alternative sugars like fructose (fru) and lactose (lac) that are absent from the environment, thereby optimizing its resources to focus heavily on glucose-specific transport systems.
 
 ### 2. Heatmap: Sample Clustering and Expression Patterns
 <img width="800" alt="Heatmap_Final_Corrected_page_1" src="https://github.com/user-attachments/assets/0d96d00e-ebec-4cb8-a0f6-beea1028a9e3" />
 
-The clustering perfectly groups the biological replicates together, confirming high experimental reliability and showing that the treatment effect outweighs individual variance. The genes are clearly divided into distinct expression modules that flip between the two conditions, highlighting a massive transcriptional rewiring.
+These cluster groups the biological replicates together, confirming high experimental reliability and showing that the treatment effect outweighs individual variance. The genes are clearly divided into distinct expression modules that flip between the two conditions, highlighting a massive transcriptional rewiring.
 
 ### 3. GO Enrichment: Functional Categorization
 <img width="800" alt="GO_named_page_1" src="https://github.com/user-attachments/assets/0e44fe42-55dd-468c-8c05-3b1aec6cb3f5" />
