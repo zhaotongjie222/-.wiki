@@ -42,3 +42,35 @@ The table below summarizes the alignment and assignment status for the 6 samples
 
 **Conclusion**
 Overall, the mapping and quantification phases were successful. We have generated a high-quality, high-depth count matrix that is fully prepared for downstream differential expression analysis using tools DESeq2.
+
+---
+
+## Transcriptome Downstream Analysis Summary
+
+### 1. Volcano Plot: Global Differential Expression
+
+> **[Insert Volcano_Plot_Labeled.jpg here]**
+> *(Tip for GitHub Wiki: Drag and drop the image here or use `![Volcano Plot](image_url)`)*
+
+The plot visualizes the magnitude and significance of gene expression changes between the two experimental groups. It clearly separates significantly upregulated and downregulated genes. The specifically labeled data points represent the core driver genes responsible for the bacterial response to the environmental change.
+
+### 2. Heatmap: Sample Clustering and Expression Patterns
+
+> **[Insert Heatmap_Final_Corrected.pdf/png here]**
+
+The clustering perfectly groups the biological replicates together, confirming high experimental reliability and showing that the treatment effect outweighs individual variance. The genes are clearly divided into distinct expression modules that flip between the two conditions, highlighting a massive transcriptional rewiring.
+
+### 3. GO Enrichment: Functional Categorization
+
+> **[Insert GO_named.pdf/png here]**
+
+The differentially expressed genes are significantly enriched in fundamental biological processes such as transmembrane transport, metabolic processing, and stress response. Structurally and molecularly, these changes are heavily concentrated in the cell wall, cell membrane, and transporter activity. This indicates a direct physical and metabolic adaptation.
+
+### 4. KEGG Enrichment: Metabolic Pathway Remodeling
+[KEGG_dotplot.pdf](https://github.com/user-attachments/files/27855400/KEGG_dotplot.pdf)
+
+The pathway analysis reveals a profound reorganization of biochemical networks. The most prominent changes occur within ABC transporters and carbohydrate metabolism like the PTS system. This demonstrates how the bacteria aggressively adjust nutrient uptake and energy allocation under stress.
+
+### 5. Comprehensive Biological Conclusion
+
+Integrating these charts with the provided literature reveals a cohesive biological narrative. The experimental treatment triggers a severe transcriptional reprogramming where the bacteria actively modify their surface structures and energy transport networks. These coordinated biochemical adjustments directly align with the stress survival and resistance mechanisms detailed in the reference study.
