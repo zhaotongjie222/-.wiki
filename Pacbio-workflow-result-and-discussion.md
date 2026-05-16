@@ -51,5 +51,15 @@ Using `nucmer`, we aligned our 12 assembled contigs against the `Aus0004` refere
 * **Main Chromosome Alignment:** The largest contig (`tig00000001`, 2.77 Mb) mapped almost entirely and contiguously to the primary `Aus0004` reference chromosome (`NC_017022.2`, 2.95 Mb).
 * **Plasmid/Element Alignments:** The remaining smaller contigs successfully mapped to various secondary reference elements (such as `NC_017032.2`, `NC_017024.2`, and `NZ_CP104269.1`), indicating that these shorter contigs likely represent distinct plasmids or mobile genetic elements.
 * A visual dot plot was generated via `mummerplot` to map these 16 collinear blocks graphically.
+<img width="800" height="800" alt="E745_vs_ref" src="https://github.com/user-attachments/assets/72eb3e0b-9ddf-4d1b-800e-6e81b4891534" />
+##Summary
+This dotplot compares a de novo PacBio genome assembly against a reference genome to assess structural consistency and assembly quality. The X-axis represents reference genome segments (e.g., NZ_CP014529.1), while the Y-axis shows assembled contigs (e.g., tig00000001), typical of assemblers like Canu or Flye.
+
+Purple diagonal alignments indicate strong synteny and high-confidence matches. Notably, a long continuous diagonal suggests that a single contig (tig00000002) captures nearly the entire main chromosome, reflecting excellent assembly continuity. Smaller purple clusters correspond to additional replicons such as plasmids.
+
+Light blue scattered dots represent repetitive elements (e.g., transposons, rRNA operons) that map to multiple genomic locations.
+
+**Conclusion:** The assembly is high-quality, with strong structural collinearity and minimal fragmentation. The presence of repetitive regions highlights the advantage of long-read PacBio sequencing in resolving complex genomic structures.
+
 
 ---
