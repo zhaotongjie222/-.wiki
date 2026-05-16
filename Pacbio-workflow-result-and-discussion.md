@@ -1,4 +1,4 @@
-## Genome Assembly (Canu)
+## Genome Assembly
 
 **Overview & Methods**
 We used the **Canu** pipeline to *de novo* assemble long-read sequencing data. The data below covers the first two preparatory phases: **Correction** (generating high-accuracy consensus sequences from raw read overlaps) and **Trimming** (removing unsupported regions and splitting chimeras).
