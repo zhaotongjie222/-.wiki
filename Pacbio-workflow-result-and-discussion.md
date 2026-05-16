@@ -54,9 +54,4 @@ Using `nucmer`, we aligned our 12 assembled contigs against the `Aus0004` refere
 
 ---
 
-### Discussion
-The pipeline successfully distilled the raw ~106x coverage down to a highly accurate ~35x dataset, purging low-quality data and yielding an incredibly robust *de novo* assembly. 
-
-The downstream Quality Control results highlight a near-complete genome. The vast majority of the genome was successfully bridged into a single massive sequence (`tig00000001`), achieving an outstanding N50 of ~2.77 Mb and an overall reference coverage of 98.60%. Furthermore, BUSCO analysis confirmed the biological integrity of the sequence, with 98.4% of the core bacterial genes perfectly intact. 
-
 Finally, the MUMmer alignments verified the structural synteny of our assembly against a related reference. The presence of 16 alignment groups across our 12 contigs perfectly illustrates the separation of the main highly-syntenic chromosome from several smaller, distinct extrachromosomal elements. Overall, this is a highly reliable assembly ready for downstream annotation.
