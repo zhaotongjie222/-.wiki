@@ -53,5 +53,3 @@ Using `nucmer`, we aligned our 12 assembled contigs against the `Aus0004` refere
 * A visual dot plot was generated via `mummerplot` to map these 16 collinear blocks graphically.
 
 ---
-
-Finally, the MUMmer alignments verified the structural synteny of our assembly against a related reference. The presence of 16 alignment groups across our 12 contigs perfectly illustrates the separation of the main highly-syntenic chromosome from several smaller, distinct extrachromosomal elements. Overall, this is a highly reliable assembly ready for downstream annotation.
