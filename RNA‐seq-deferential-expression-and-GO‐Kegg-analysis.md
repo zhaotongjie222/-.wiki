@@ -48,26 +48,23 @@ Overall, the mapping and quantification phases were successful. We have generate
 ## Transcriptome Downstream Analysis Summary
 
 ### 1. Volcano Plot: Global Differential Expression
-
-> **[Insert Volcano_Plot_Labeled.jpg here]**
-> *(Tip for GitHub Wiki: Drag and drop the image here or use `![Volcano Plot](image_url)`)*
+<img width="2100" height="1800" alt="Volcano_Plot_Labeled" src="https://github.com/user-attachments/assets/31d22402-e2aa-43c9-9cf4-62e943744f11" />
 
 The plot visualizes the magnitude and significance of gene expression changes between the two experimental groups. It clearly separates significantly upregulated and downregulated genes. The specifically labeled data points represent the core driver genes responsible for the bacterial response to the environmental change.
 
 ### 2. Heatmap: Sample Clustering and Expression Patterns
+<img width="1404" height="1512" alt="Heatmap_Final_Corrected_page_1" src="https://github.com/user-attachments/assets/0d96d00e-ebec-4cb8-a0f6-beea1028a9e3" />
 
-> **[Insert Heatmap_Final_Corrected.pdf/png here]**
 
 The clustering perfectly groups the biological replicates together, confirming high experimental reliability and showing that the treatment effect outweighs individual variance. The genes are clearly divided into distinct expression modules that flip between the two conditions, highlighting a massive transcriptional rewiring.
 
 ### 3. GO Enrichment: Functional Categorization
-
-> **[Insert GO_named.pdf/png here]**
+<img width="1728" height="1296" alt="GO_named_page_1" src="https://github.com/user-attachments/assets/0e44fe42-55dd-468c-8c05-3b1aec6cb3f5" />
 
 The differentially expressed genes are significantly enriched in fundamental biological processes such as transmembrane transport, metabolic processing, and stress response. Structurally and molecularly, these changes are heavily concentrated in the cell wall, cell membrane, and transporter activity. This indicates a direct physical and metabolic adaptation.
 
 ### 4. KEGG Enrichment: Metabolic Pathway Remodeling
-![KEGG_dotplot](https://github.com/user-attachments/assets/500d4d17-a3ca-4aee-9a8a-10b75b5e9dfc)
+<img width="1728" height="1296" alt="KEGG_dotplot_page_1" src="https://github.com/user-attachments/assets/0b54f967-68fb-4dd7-8454-fd79bf78aab7" />
 
 The pathway analysis reveals a profound reorganization of biochemical networks. The most prominent changes occur within ABC transporters and carbohydrate metabolism like the PTS system. This demonstrates how the bacteria aggressively adjust nutrient uptake and energy allocation under stress.
 
