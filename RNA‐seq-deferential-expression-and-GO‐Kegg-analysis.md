@@ -93,8 +93,61 @@ Additionally, since free glucose is the primary carbohydrate available in human 
 ### 2. Heatmap: Sample Clustering and Expression Patterns
 <img width="800" alt="Heatmap_Final_Corrected_page_1" src="https://github.com/user-attachments/assets/0d96d00e-ebec-4cb8-a0f6-beea1028a9e3" />
 
-These cluster groups the biological replicates together, confirming high experimental reliability and showing that the treatment effect outweighs individual variance. The genes are clearly divided into distinct expression modules that flip between the two conditions, highlighting a massive transcriptional rewiring.
+The genes are clearly divided into distinct expression modules that flip between the two conditions, highlighting a massive transcriptional rewiring.
+## 1. High in BHI / Low in Serum  
+*(Red in BHI, Blue in Serum)*
 
+### Corresponding Gene
+- **pbuO** (Purine Utilization / Permease Transporter)
+
+### Significance for BHI vs. Serum
+
+- **In BHI Medium:**  
+  BHI is an ultra-rich broth abundant in free organic nutrients, including salvageable purine bases. *E. faecium* highly expresses **pbuO** to actively import external purines from the environment, conserving energy by utilizing the salvage pathway.
+
+- **In Human Serum:**  
+  Free nucleotide precursors are scarce in human serum. Consequently, the salvage transporter **pbuO** is downregulated. Instead, the bacterium switches to the energy-intensive *de novo* purine biosynthesis pathway (the **pur** gene cluster highlighted in the volcano plot) to synthesize its own DNA/RNA building blocks.
+
+---
+
+## 2. High in Serum / Low in BHI  
+*(Red in Serum, Blue in BHI)*
+
+### Corresponding Genes
+
+#### Fatty Acid & Lipid Biosynthesis
+- **accA**
+- **accB**
+- **accD**
+- **acpA**
+- **fabD**
+- **fabF**
+- **fabG_1**
+- **fabH**
+- **fabZ_1**
+
+#### Ribosomal Proteins & Translation
+- **rplA**
+- **rplJ**
+- **rplK**
+- **rplL**
+- **rsfS**
+
+#### Metabolism & Transport
+- **ackA**
+- **btuD_1**
+- **cfiB**
+- **COQ5_1**
+- **tagG**
+- **tmcAL**
+- **ybiT_1**
+- **yeeN**
+- **yqeH**
+- **hypothetical protein**
+
+### Membrane Remodeling & Envelope Stress
+
+The strong upregulation of acetyl-CoA carboxylase subunits (**acc**) and fatty acid synthase components (**fab**) in serum indicates active membrane remodeling. Alterations in cell wall and cytoplasmic membrane biosynthesis pathways are critical homeostatic adaptations when the pathogen transitions into a nutrient-poor and stressful physiological environment such as human serum. These changes help maintain cellular integrity and functionality under stress conditions.
 ### 3. GO Enrichment: Functional Categorization
 <img width="800" alt="GO_named_page_1" src="https://github.com/user-attachments/assets/0e44fe42-55dd-468c-8c05-3b1aec6cb3f5" />
 
