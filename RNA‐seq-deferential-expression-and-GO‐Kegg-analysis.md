@@ -67,7 +67,7 @@ The clustering perfectly groups the biological replicates together, confirming h
 The differentially expressed genes are significantly enriched in fundamental biological processes such as transmembrane transport, metabolic processing, and stress response. Structurally and molecularly, these changes are heavily concentrated in the cell wall, cell membrane, and transporter activity. This indicates a direct physical and metabolic adaptation.
 
 ### 4. KEGG Enrichment: Metabolic Pathway Remodeling
-[KEGG_dotplot.pdf](https://github.com/user-attachments/files/27855400/KEGG_dotplot.pdf)
+![KEGG_dotplot](https://github.com/user-attachments/assets/500d4d17-a3ca-4aee-9a8a-10b75b5e9dfc)
 
 The pathway analysis reveals a profound reorganization of biochemical networks. The most prominent changes occur within ABC transporters and carbohydrate metabolism like the PTS system. This demonstrates how the bacteria aggressively adjust nutrient uptake and energy allocation under stress.
 
