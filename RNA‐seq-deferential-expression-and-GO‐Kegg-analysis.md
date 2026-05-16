@@ -45,7 +45,7 @@ Overall, the mapping and quantification phases were successful. We have generate
 
 ---
 
-## Transcriptome Downstream Analysis Summary
+## Downstream Analysis
 
 ### 1. Volcano Plot: Global Differential Expression
 <img width="800" alt="Volcano_Plot_Labeled" src="https://github.com/user-attachments/assets/31d22402-e2aa-43c9-9cf4-62e943744f11" />
