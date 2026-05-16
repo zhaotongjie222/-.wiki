@@ -3,7 +3,7 @@
 **Overview & Methods**
 We evaluated raw read quality and performed adapter trimming using **FastQC** and **fastp**. Sample `ERR1797970` is used below as a representative dataset.
 
-**Key Results (Sample: ERR1797970)**
+**Results(Sample: ERR1797970)**
 * **Raw Quality (FastQC):** 6,108,011 paired-end reads (151 bp). Base quality was excellent (Phred > 30), but Illumina adapters were detected.
 * **Trimming (fastp):** * **Retained Reads:** 12,187,414 total reads (~99.77% survival rate).
   * **Quality Metrics:** Q20 rate reached **99.30%**, and Q30 reached **97.63%**. 
