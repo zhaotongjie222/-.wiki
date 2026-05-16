@@ -47,7 +47,7 @@ Overall, the mapping and quantification phases were successful. We have generate
 
 ## Downstream Analysis
 
-### 1. Volcano Plot: Global Differential Expression
+### 1. Volcano Plot: Differential Expression
 <img width="800" alt="Volcano_Plot_Labeled" src="https://github.com/user-attachments/assets/31d22402-e2aa-43c9-9cf4-62e943744f11" />
 
 The plot visualizes the magnitude and significance of gene expression changes between the two experimental groups. It clearly separates significantly upregulated and downregulated genes. The specifically labeled data points represent the core driver genes responsible for the bacterial response to the environmental change.
@@ -67,6 +67,6 @@ The differentially expressed genes are significantly enriched in fundamental bio
 
 The pathway analysis reveals a profound reorganization of biochemical networks. The most prominent changes occur within ABC transporters and carbohydrate metabolism like the PTS system. This demonstrates how the bacteria aggressively adjust nutrient uptake and energy allocation under stress.
 
-### 5. Comprehensive Biological Conclusion
+### 5. Conclusion
 
 Integrating these charts with the provided literature reveals a cohesive biological narrative. The experimental treatment triggers a severe transcriptional reprogramming where the bacteria actively modify their surface structures and energy transport networks. These coordinated biochemical adjustments directly align with the stress survival and resistance mechanisms detailed in the reference study.
