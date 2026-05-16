@@ -50,7 +50,45 @@ Overall, the mapping and quantification phases were successful. We have generate
 ### 1. Volcano Plot: Differential Expression
 <img width="800" alt="Volcano_Plot_Labeled" src="https://github.com/user-attachments/assets/31d22402-e2aa-43c9-9cf4-62e943744f11" />
 
-The plot visualizes the magnitude and significance of gene expression changes between the two experimental groups. It clearly separates significantly upregulated and downregulated genes. The specifically labeled data points represent the core driver genes responsible for the bacterial response to the environmental change. the differential gene expression of the clinical isolate Enterococcus faecium E745 during exponential growth in human serum compared to rich BHI medium. The up-regulated genes (red dots) are primarily composed of the core de novo purine biosynthesis gene cluster—including purN, purH, purM, purD, purF, purC, purS, purL, and purQ —reflecting that human serum is a nutrient-restricted environment poor in nucleotide precursors. The bacterium must drastically up-regulate these genes to synthesize its own raw materials for DNA and RNA replication to successfully survive and proliferate within the bloodstream , which was functionally validated by transposon knockout experiments demonstrating that mutants of these purine genes (such as purD, purH, purL, purQ, and purC) exhibit severe growth impairments specifically in serum. Conversely, the down-regulated genes (blue dots) consist of lipid and cell membrane synthesis genes (the fab family and acpA) alongside alternative sugar metabolism genes (fruA_5, lacC_1, lacS). This down-regulation occurs because the bacterium experiences a much lower growth rate in serum than in rich BHI broth , prompting it to turn off energy-expensive membrane construction and remodeling pathways to conserve resources in a nutrient-poor environment. Furthermore, because free glucose is the primary carbohydrate available in appreciable amounts within human serum , the bacterium deactivates transport and metabolic machinery for alternative sugars like fructose (fru) and lactose (lac) that are absent from the environment, thereby optimizing its resources to focus heavily on glucose-specific transport systems.
+The plot visualizes the magnitude and significance of gene expression changes between the two experimental groups. It clearly separates significantly upregulated and downregulated genes. The specifically labeled data points represent the core driver genes responsible for the bacterial response to the environmental change.
+
+## Differential Gene Expression in *Enterococcus faecium* E745
+
+This analysis examines the differential gene expression of the clinical isolate *Enterococcus faecium* E745 during exponential growth in human serum compared to rich BHI medium.
+
+### Upregulated Genes (Red Dots)
+
+The upregulated genes are primarily composed of the core *de novo* purine biosynthesis gene cluster, including:
+
+- **purN**
+- **purH**
+- **purM**
+- **purD**
+- **purF**
+- **purC**
+- **purS**
+- **purL**
+- **purQ**
+
+This reflects that human serum is a nutrient-restricted environment poor in nucleotide precursors. As a result, the bacterium must drastically upregulate these genes to synthesize its own raw materials for DNA and RNA replication, enabling survival and proliferation within the bloodstream.
+
+This functional importance was validated by transposon knockout experiments, which demonstrated that mutants of these purine genes (e.g., **purD**, **purH**, **purL**, **purQ**, and **purC**) exhibit severe growth impairments specifically in serum.
+
+### Downregulated Genes (Blue Dots)
+
+The downregulated genes include:
+
+- Lipid and cell membrane synthesis genes:
+  - **fab family**
+  - **acpA**
+- Alternative sugar metabolism genes:
+  - **fruA_5**
+  - **lacC_1**
+  - **lacS**
+
+This downregulation is attributed to the bacterium experiencing a much lower growth rate in serum compared to rich BHI broth. Consequently, it reduces energy expenditure by turning off costly membrane construction and remodeling pathways.
+
+Additionally, since free glucose is the primary carbohydrate available in human serum, the bacterium deactivates transport and metabolic systems for alternative sugars such as fructose (**fru**) and lactose (**lac**), which are absent in this environment. This metabolic adjustment allows the organism to optimize resource allocation toward glucose-specific uptake and utilization.
 
 ### 2. Heatmap: Sample Clustering and Expression Patterns
 <img width="800" alt="Heatmap_Final_Corrected_page_1" src="https://github.com/user-attachments/assets/0d96d00e-ebec-4cb8-a0f6-beea1028a9e3" />
