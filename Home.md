@@ -11,7 +11,7 @@ Xinglin Zhang, Vincent de Maat, Ana M. Guzmán Prieto, Tomasz K. Prajsnar, Jumam
 
 *Enterococcus faecium* is a commensal bacterium in the human gut that is associated with opportunistic bloodstream infections in immunocompromised hospitalized patients. Moreover, it has recently acquired resistance to multiple antibiotics, which represents a major public health concern. However, the growth and survival mechanisms of this opportunistic pathogen in the bloodstream have not been fully characterized.
 
-In this study, genes that enable *E. faecium* to grow in human blood are identified using profiling techniques based on **RNA-Seq** and **Tn-Seq**.
+In this study, genes that enable *E. faecium* to grow in human blood are identified using profiling techniques based on **RNA-Seq**.
 
 ---
 
@@ -19,10 +19,8 @@ In this study, genes that enable *E. faecium* to grow in human blood are identif
 
 - Illumina
 - PacBio
-- Nanopore
 - Genome Assembly
 - RNA-Seq
-- Tn-Seq
 - Differential Expression
 
 ---
@@ -38,11 +36,5 @@ In this study, genes that enable *E. faecium* to grow in human blood are identif
   - Rich medium
 - RNA-Seq data used to identify differentially expressed genes.
 
-### 3. Tn-Seq Analysis
-- Identification of genes contributing to:
-  - Survival
-  - Fitness
-  - Growth in human serum
-- Based on transposon insertion sequencing (Tn-Seq).
 
 ---
