@@ -11,6 +11,62 @@ We used the **Canu** pipeline to *de novo* assemble long-read sequencing data. T
 
 **Discussion**
 The Canu pipeline successfully distilled the raw ~106x coverage down to a highly accurate ~35.8x coverage dataset. The increased N50 length and complete absence of library artifacts confirm that the lowest-quality data has been purged, providing a reliable, optimized foundation for the final assembly phase.
+[cite_start]code
+
+```bash
+#!/bin/bash -l
+#SBATCH -A uppmax2026-1-61
+#SBATCH -p pelle
+#SBATCH -c 4
+#SBATCH -t 05:00:00
+#SBATCH -J pacbio_assembly_polishing
+#SBATCH --mail-type=ALL
+#SBATCH --output=%x.%j.out
+
+# ==========================================
+# Step 0: Load necessary environment (Modules)
+# ==========================================
+module load canu/2.3-GCCcore-13.3.0-Java-17
+module load minimap2/2.30-GCCcore-13.3.0
+module load SAMtools/1.22.1-GCC-13.3.0
+module load BCFtools/1.22.1-GCC-13.3.0
+
+# ==========================================
+# Path and environment variable settings
+# ==========================================
+INPUT_DIR="/crex/proj/uppmax2026-1-61/Genome_Analysis/1_Zhang_2017/genomics_data/PacBio"
+OUTPUT_DIR="/gorilla/home/tozh3226/E745_analysis_results"
+
+mkdir -p ${OUTPUT_DIR}
+cd ${OUTPUT_DIR}
+
+GENOME_SIZE="5m" 
+THREADS=4        
+PREFIX="bacteria"
+INPUT_READS="${INPUT_DIR}/*.subreads.fastq.gz"
+
+# ==========================================
+# Step 1: Genome Assembly (using Canu)
+# ==========================================
+echo "Starting Canu Assembly..."
+
+# Added useGrid=false and maxThreads=4 as required by the manual
+canu \
+    -p ${PREFIX} \
+    -d ${OUTPUT_DIR}/${PREFIX}_canu_out \
+    genomeSize=${GENOME_SIZE} \
+    useGrid=false \
+    maxThreads=${THREADS} \
+    -pacbio ${INPUT_READS}
+
+echo "Canu Assembly phase finished."
+
+DRAFT_FASTA="${OUTPUT_DIR}/${PREFIX}_canu_out/${PREFIX}.contigs.fasta"
+if [ ! -f "$DRAFT_FASTA" ]; then
+    echo "Error: Draft assembly not found at ${DRAFT_FASTA}. Exiting."
+    exit 1
+fi
+
 
 ## 2. Quality Control & Validation
 
