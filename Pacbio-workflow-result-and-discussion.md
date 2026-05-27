@@ -91,6 +91,7 @@ The assembly demonstrated excellent functional completeness, capturing nearly al
 | **Missing BUSCOs (M)** | 0 | 0.0% |
 | **Total Groups Searched** | 124 | 100% |
 
+
 #### B. Assembly Contiguity (QUAST)
 QUAST metrics confirmed a highly contiguous assembly, successfully resolving the genome into just 12 contigs. 
 
@@ -119,5 +120,31 @@ This figure compares the *de novo* PacBio genome assembly against a reference ge
 
 **Conclusion:** The assembly demonstrates high quality and continuity, characterized by strong structural collinearity and minimal fragmentation. Furthermore, the mapping of highly repetitive regions underscores the distinct advantage of utilizing long-read PacBio sequencing to successfully resolve and scaffold these complex genomic structures.
 
+##code
+```
+module load QUAST/5.3.0-gfbf-2024a
+module load MUMmer/4.0.1-GCCcore-13.3.0
+module load BUSCO/5.8.2-gfbf-2024a
 
+cd /gorilla/home/tozh3226/E745_analysis_results/
+CANU_DIR="/gorilla/home/tozh3226/E745_analysis_results/bacteria_canu_out"
+ASSEMBLY_FILE="/gorilla/home/tozh3226/E745_analysis_results/bacteria_canu_out/bacteria.contigs.fasta" 
+
+# ==========================================
+# 1. QUAST Evaluation (verify assembly accuracy using E745 official reference)
+# ==========================================
+quast.py $ASSEMBLY_FILE -r $REFERENCE_QUAST -o quast_results -t 2
+
+# ==========================================
+# 2. BUSCO Evaluation
+# ==========================================
+busco -i $ASSEMBLY_FILE -l bacteria_odb10 -o busco_results -m genome -c 2
+
+# ==========================================
+# 3. MUMmerplot Evaluation (synteny comparison using Aus0004 reference)
+# ==========================================
+nucmer --prefix=mummer_aln $REFERENCE_MUMMER $ASSEMBLY_FILE
+mummerplot --png -R $REFERENCE_MUMMER -Q $ASSEMBLY_FILE --prefix=mummer_plot mummer_aln.delta
+
+```
 ---
