@@ -11,7 +11,8 @@ We used the **Canu** pipeline to *de novo* assemble long-read sequencing data. T
 
 **Discussion**
 The Canu pipeline successfully distilled the raw ~106x coverage down to a highly accurate ~35.8x coverage dataset. The increased N50 length and complete absence of library artifacts confirm that the lowest-quality data has been purged, providing a reliable, optimized foundation for the final assembly phase.
-[cite_start]code
+
+##code
 
 ```bash
 #!/bin/bash -l
@@ -66,7 +67,7 @@ if [ ! -f "$DRAFT_FASTA" ]; then
     echo "Error: Draft assembly not found at ${DRAFT_FASTA}. Exiting."
     exit 1
 fi
-
+```
 
 ## 2. Quality Control & Validation
 
