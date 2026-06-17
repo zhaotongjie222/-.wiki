@@ -243,60 +243,145 @@ ggsave("Volcano_Plot.png", width=8, height=6, dpi=300)
 ### 2. Heatmap
 <img width="800" alt="Heatmap_Final_Corrected_page_1" src="https://github.com/user-attachments/assets/0d96d00e-ebec-4cb8-a0f6-beea1028a9e3" />
 The heatmap visualizes the relative expression levels of the top 50 DEGs across two distinct experimental conditions, with 3 biological replicate for each group. Each row represents an individual gene, and each column represents a specific sample replicate. The color gradient is based on the Z-score, which represents the normalized relative expression level of each gene across all samples.
-## 1. High in BHI / Low in Serum  
-*(Red in BHI, Blue in Serum)*
 
-### Corresponding Gene
-- **pbuO** (Purine Utilization / Permease Transporter)
+# Differential Gene Expression Analysis Between BHI and Serum Conditions
 
-### Significance for BHI vs. Serum
+## 1. BHI Experimental Group
 
-- **In BHI Medium:**  
-  BHI is an ultra-rich broth abundant in free organic nutrients, including salvageable purine bases. *E. faecium* highly expresses **pbuO** to actively import external purines from the environment, conserving energy by utilizing the salvage pathway.
+### Overall Expression Pattern and Reproducibility
 
-- **In Human Serum:**  
-  Free nucleotide precursors are scarce in human serum. Consequently, the salvage transporter **pbuO** is downregulated. Instead, the bacterium switches to the energy-intensive *de novo* purine biosynthesis pathway (the **pur** gene cluster highlighted in the volcano plot) to synthesize its own DNA/RNA building blocks.
+The three biological replicates of the BHI group exhibit highly consistent expression profiles, indicating strong experimental reproducibility. The vast majority of the top 50 differentially expressed genes (DEGs) display negative Z-scores (blue color) under the BHI condition, suggesting that their expression levels are below the overall average across all samples and represent a relatively low-expression state.
+
+### Specifically Upregulated Gene
+
+Only **pbuO** shows significantly elevated expression (positive Z-score, red color) in the BHI group, while it is downregulated in the Serum group.
+
+The **pbuO** gene is functionally associated with purine/nucleoside transport and metabolism, suggesting enhanced nucleoside uptake and metabolic activity under BHI culture conditions.
+
+### Functional Categories of Downregulated Genes
+
+Genes showing low expression in the BHI group mainly belong to the following functional categories:
+
+#### Ribosomal Protein Genes
+
+- `rplA`
+- `rplJ`
+- `rplK`
+- `rplL`
+
+These genes indicate reduced activity of protein translation and biosynthesis pathways under BHI culture conditions.
+
+#### Fatty Acid Biosynthesis Genes
+
+- `fabH`
+- `fabF`
+- `fabD`
+- `fabG_1`
+- `fabZ_1`
+- `accA`
+- `accB`
+- `accD`
+
+These genes suggest that lipid biosynthesis and membrane formation pathways remain in a relatively low-activity state in BHI medium.
+
+#### Other Metabolic and Transport-Related Genes
+
+Examples include:
+
+- `yqeH`
+- `yeeN`
+- `tagG`
+- `acpA`
+- `ackA`
+
+Additionally, several hypothetical proteins with currently unannotated functions are also downregulated.
 
 ---
 
-## 2. High in Serum / Low in BHI  
-*(Red in Serum, Blue in BHI)*
+## 2. Serum Experimental Group
 
-### Corresponding Genes
+### Overall Expression Pattern and Reproducibility
 
-#### Fatty Acid & Lipid Biosynthesis
-- **accA**
-- **accB**
-- **accD**
-- **acpA**
-- **fabD**
-- **fabF**
-- **fabG_1**
-- **fabH**
-- **fabZ_1**
+The three biological replicates of the Serum group also exhibit excellent consistency. Their expression pattern shows a clear separation from the BHI group.
 
-#### Ribosomal Proteins & Translation
-- **rplA**
-- **rplJ**
-- **rplK**
-- **rplL**
-- **rsfS**
+Except for **pbuO**, all displayed top DEGs exhibit positive Z-scores (red color) in the Serum condition, indicating expression levels above the overall average. This suggests that the serum environment broadly induces transcriptional activation of these genes.
 
-#### Metabolism & Transport
-- **ackA**
-- **btuD_1**
-- **cfiB**
-- **COQ5_1**
-- **tagG**
-- **tmcAL**
-- **ybiT_1**
-- **yeeN**
-- **yqeH**
-- **hypothetical protein**
+### Core Upregulated Genes and Functional Pathways
 
-### Membrane Remodeling & Envelope Stress
+#### Fatty Acid Biosynthesis Pathway
 
-The strong upregulation of acetyl-CoA carboxylase subunits (**acc**) and fatty acid synthase components (**fab**) in serum indicates active membrane remodeling. Alterations in cell wall and cytoplasmic membrane biosynthesis pathways are critical homeostatic adaptations when the pathogen transitions into a nutrient-poor and stressful physiological environment such as human serum. These changes help maintain cellular integrity and functionality under stress conditions.
+This represents the most significantly induced functional cluster in the Serum group.
+
+Among these genes, **fabH** exhibits the strongest upregulation (deepest red color, Z-score approaching 1.0).
+
+Other coordinately upregulated genes include:
+
+- `fabF`
+- `fabD`
+- `fabG_1`
+- `fabZ_1`
+- `accA`
+- `accB`
+- `accD`
+
+The synchronized induction of these genes indicates that serum exposure strongly activates bacterial fatty acid biosynthesis.
+
+This response is commonly associated with:
+
+- Adaptation to host-associated environments
+- Cell membrane biogenesis
+- Resistance to environmental stress
+
+#### Ribosomal Protein Genes
+
+Upregulated ribosomal genes include:
+
+- `rplA`
+- `rplJ`
+- `rplK`
+- `rplL`
+
+Their increased expression suggests enhanced protein translation capacity and elevated overall metabolic activity in serum-grown bacteria.
+
+#### Other Functional Genes
+
+Additional upregulated genes include:
+
+**Transport-related genes**
+
+- `tmcAL`
+- `tagG`
+- `btuD_1`
+
+**Metabolic enzymes**
+
+- `ackA`
+- `acpA`
+- `cfiB`
+
+Several hypothetical proteins are also induced, indicating a broad transcriptional adaptation to the serum environment.
+
+### Specifically Downregulated Gene
+
+Only **pbuO** displays significantly decreased expression (negative Z-score, blue color) in the Serum group.
+
+The repression of **pbuO** may reflect a shift in bacterial nucleoside acquisition and metabolic strategies under serum growth conditions.
+
+---
+
+# Overall Summary
+
+The two experimental conditions exhibit a highly distinct transcriptional landscape.
+
+Key observations include:
+
+- Strong clustering of biological replicates within each condition, demonstrating excellent experimental reproducibility.
+- Clear separation between BHI and Serum expression profiles.
+- Serum exposure induces widespread transcriptional activation.
+- Fatty acid biosynthesis and protein translation pathways are among the most strongly upregulated processes in serum.
+- BHI conditions maintain relatively low expression of these pathways while specifically promoting expression of the nucleoside transporter **pbuO**.
+
+Overall, serum cultivation triggers substantial transcriptional remodeling characterized by increased lipid biosynthesis, enhanced translational activity, and broad metabolic adaptation. The high consistency among biological replicates supports the robustness and biological significance of the observed differential expression patterns.
 
 ##code
 ```
