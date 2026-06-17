@@ -108,7 +108,23 @@ QUAST metrics confirmed a highly contiguous assembly, successfully resolving the
 Using `nucmer`, we aligned our assembled contigs against the reference genome. The resulting `.delta` file revealed **12 distinct alignment groups** . 
 <img width="800" height="800" alt="E745_vs_ref" src="https://github.com/user-attachments/assets/ab837c84-ab59-46f2-9448-45f92263d7c1" />
 
-# MUMmer (NUCmer) Genome Alignment Analysis
+grep "^>" "/gorilla/home/tozh3226/wiki/RNA/Code/Pacbio/E745_vs_ref_filtered.delta"
+>NZ_CP014529.1 tig00000001 2765010 2775940
+>NZ_CP014535.1 tig00000001 65558 2775940
+>NZ_CP014530.1 tig00000002 223688 218560
+>NZ_CP014534.1 tig00000002 55167 218560
+>NZ_CP014534.1 tig00000003 55167 30565
+>NZ_CP014534.1 tig00000004 55167 14566
+>NZ_CP014530.1 tig00000004 223688 14566
+>NZ_CP014531.1 tig00000005 32423 40013
+>NZ_CP014534.1 tig00000006 55167 15219
+>NZ_CP014535.1 tig00000007 65558 25326
+>NZ_CP014533.1 tig00000008 17254 15966
+>NZ_CP014535.1 tig00000010 65558 7497
+>NZ_CP014530.1 tig00000011 223688 10953
+>NZ_CP014532.1 tig00000012 9310 15452
+>NZ_CP014532.1 tig00000013 9310 7041
+
 
 ## Reference and Query Genome Overview
 
