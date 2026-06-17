@@ -493,7 +493,58 @@ ggsave("GO_named.pdf", width=10, height=8)
 ### 4. KEGG Enrichment: Metabolic Pathway Remodeling
 <img width="800" alt="KEGG_dotplot_page_1" src="https://github.com/user-attachments/assets/0b54f967-68fb-4dd7-8454-fd79bf78aab7" />
 
-The pathway analysis reveals a profound reorganization of biochemical networks. The most prominent changes occur within ABC transporters and carbohydrate metabolism like the PTS system. This demonstrates how the bacteria aggressively adjust nutrient uptake and energy allocation under stress.
+# KEGG Enrichment Analysis and Functional Interpretation
+
+## Enrichment Profile
+
+In contrast to the broad functional enrichment observed in the GO analysis, KEGG enrichment analysis identified only a single statistically significant category: **putative transposase**.
+
+This term reached an enrichment significance of approximately **4.37 on the −log₁₀ adjusted p-value scale**, corresponding to an adjusted p-value of **4.24 × 10⁻⁵**, which satisfies the significance threshold.
+
+---
+
+## Biological Implications
+
+### Genomic Adaptive Response to the Host Environment
+
+Transposases are catalytic enzymes associated with transposable elements and are responsible for mediating:
+
+- DNA transposition
+- Genome rearrangement
+- Horizontal gene transfer
+
+The significant enrichment of transposase-associated genes suggests that growth in host serum may stimulate the activity of mobile genetic elements within the bacterial genome.
+
+This increase in genomic plasticity could represent an adaptive strategy that facilitates rapid evolutionary responses to environmental stressors encountered in serum, including:
+
+- Altered nutrient availability
+- Osmotic stress
+- Host-derived immune pressures
+
+By promoting genetic variation and genome reorganization, transposable elements may enhance the ability of bacteria to adapt to challenging host-associated environments.
+
+---
+
+## Considerations and Limitations
+
+### Functional Annotation Uncertainty
+
+The designation **"putative transposase"** is based on sequence homology and computational annotation rather than direct experimental validation.
+
+Consequently, although these genes are predicted to encode transposase-related proteins, their precise biological functions remain uncertain and require confirmation through functional genomics approaches.
+
+---
+
+## Overall Summary
+
+KEGG enrichment analysis identified **putative transposase** as the only significantly enriched category among the differentially expressed genes. The coordinated regulation of transposase-related genes suggests enhanced activity of mobile genetic elements during growth in serum, potentially contributing to bacterial genome plasticity and environmental adaptation.
+
+Together with the GO enrichment results, these findings indicate that bacterial adaptation to serum is characterized by two major features:
+
+1. Extensive upregulation of ribosome biogenesis and protein translation machinery.
+2. Activation of transposase-associated genes that may facilitate genomic flexibility and adaptive evolution.
+
+These complementary responses likely contribute to bacterial survival and fitness within the host serum environment.
 
 ### 5. Conclusion
 
