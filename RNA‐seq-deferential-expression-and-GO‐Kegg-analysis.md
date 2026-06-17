@@ -535,7 +535,7 @@ Consequently, although these genes are predicted to encode transposase-related p
 
 ---
 
-## Overall Summary
+## Summary
 
 KEGG enrichment analysis identified **putative transposase** as the only significantly enriched category among the differentially expressed genes. The coordinated regulation of transposase-related genes suggests enhanced activity of mobile genetic elements during growth in serum, potentially contributing to bacterial genome plasticity and environmental adaptation.
 
