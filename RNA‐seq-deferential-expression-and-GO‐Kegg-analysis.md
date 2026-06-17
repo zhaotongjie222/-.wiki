@@ -154,45 +154,33 @@ done
 ### 1. Volcano Plot: Differential Expression
 <img width="800" alt="Volcano_Plot_Labeled" src="https://github.com/user-attachments/assets/31d22402-e2aa-43c9-9cf4-62e943744f11" />
 
-The plot visualizes the magnitude and significance of gene expression changes between the two experimental groups. It clearly separates significantly upregulated and downregulated genes. The specifically labeled data points represent the core driver genes responsible for the bacterial response to the environmental change.
+The plot visualizes the magnitude and significance of gene expression changes from two experimental groups. Dashed lines delineate the established thresholds for both statistical significance and the magnitude of fold change. Red dots indicate up-regulated genes, blue dots indicate down-regulated genes, and grey dots represent background genes with no significant change.
 
 ## Differential Gene Expression in *Enterococcus faecium* E745
 
 This analysis examines the differential gene expression of the clinical isolate *Enterococcus faecium* E745 during exponential growth in human serum compared to rich BHI medium.
 
-### Upregulated Genes (Red Dots)
+### Upregulated Genes
 
-The upregulated genes are primarily composed of the core *de novo* purine biosynthesis gene cluster, including:
+The annotated upregulated genes are purine biosynthesis gene cluster. 
 
-- **purN**
-- **purH**
-- **purM**
-- **purD**
-- **purF**
-- **purC**
-- **purS**
-- **purL**
-- **purQ**
+This reflects that experiement group of human serum with nutrient restricted environment poor in nucleotide precursors. As a result, the bacterium must upregulate these genes to synthesize its own raw materials for DNA and RNA replication, enabling survival and proliferation within the bloodstream.
 
-This reflects that human serum is a nutrient-restricted environment poor in nucleotide precursors. As a result, the bacterium must drastically upregulate these genes to synthesize its own raw materials for DNA and RNA replication, enabling survival and proliferation within the bloodstream.
-
-This functional importance was validated by transposon knockout experiments, which demonstrated that mutants of these purine genes (e.g., **purD**, **purH**, **purL**, **purQ**, and **purC**) exhibit severe growth impairments specifically in serum.
-
-### Downregulated Genes (Blue Dots)
+### Downregulated Genes
 
 The downregulated genes include:
 
 - Lipid and cell membrane synthesis genes:
   - **fab family**
-  - **acpA**
 - Alternative sugar metabolism genes:
   - **fruA_5**
   - **lacC_1**
   - **lacS**
 
-This downregulation is attributed to the bacterium experiencing a much lower growth rate in serum compared to rich BHI broth. Consequently, it reduces energy expenditure by turning off costly membrane construction and remodeling pathways.
+This reflects that experiement group of BH medium with nutrient rich environment. The significant suppression of these genes in serum indicates a metabolic shift—suggesting that the bacteria may be conserving energy or relying on host-derived resources rather than maintaining costly de novo synthesis and alternative sugar scavenging pathways.
 
-Additionally, since free glucose is the primary carbohydrate available in human serum, the bacterium deactivates transport and metabolic systems for alternative sugars such as fructose (**fru**) and lactose (**lac**), which are absent in this environment. This metabolic adjustment allows the organism to optimize resource allocation toward glucose-specific uptake and utilization.
+Additionally, the hypothetical protein on top with many genes stacked in a straight line is probably due to very low P value, the software automatically caps it at the minimum possible value to prevent the graph from stretching to infinity. This causes annotation fail. However it still responsive to the shift between BH medium and serum.
+
 
 ##code
 ```
@@ -263,7 +251,6 @@ ggsave("Volcano_Plot.png", width=8, height=6, dpi=300)
 ### 2. Heatmap: Sample Clustering and Expression Patterns
 <img width="800" alt="Heatmap_Final_Corrected_page_1" src="https://github.com/user-attachments/assets/0d96d00e-ebec-4cb8-a0f6-beea1028a9e3" />
 
-The genes are clearly divided into distinct expression modules that flip between the two conditions, highlighting a massive transcriptional rewiring.
 ## 1. High in BHI / Low in Serum  
 *(Red in BHI, Blue in Serum)*
 
