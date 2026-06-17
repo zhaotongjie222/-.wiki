@@ -128,7 +128,7 @@ grep "^>" "/gorilla/home/tozh3226/wiki/RNA/Code/Pacbio/E745_vs_ref_filtered.delt
 
 ## Reference and Query Genome Overview
 
-The MUMmer (NUCmer) dot plot compares the PacBio de novo assembly against the reference genome.
+The MUMmer plot compares the PacBio de novo assembly against the reference genome.
 
 **Reference genome (REF, x-axis)**
 
@@ -142,7 +142,7 @@ The MUMmer (NUCmer) dot plot compares the PacBio de novo assembly against the re
 - Consists of **12 contigs** generated from PacBio sequencing.
 - Contigs are ordered from largest to smallest along the y-axis.
 
-The final two numerical columns in the alignment summary represent the total sequence length (bp) of the corresponding reference and query sequences.
+The final two numerical columns in the alignment summary represent the total sequence length of the corresponding reference and query sequences.
 
 ---
 
