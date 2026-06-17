@@ -105,10 +105,11 @@ QUAST metrics confirmed a highly contiguous assembly, successfully resolving the
 | **Misassemblies** | 8 |
 
 #### C. Synteny & Collinearity (MUMmer)
-Using `nucmer`, we aligned our 12 assembled contigs against the `Aus0004` reference genome. The resulting `.delta` file revealed **16 distinct alignment groups** between our contigs and the reference's multiple sequences (main chromosome + plasmids). 
-* **Main Chromosome Alignment:** The largest contig (`tig00000001`, 2.77 Mb) mapped almost entirely and contiguously to the primary `Aus0004` reference chromosome (`NC_017022.2`, 2.95 Mb).
-* **Plasmid/Element Alignments:** The remaining smaller contigs successfully mapped to various secondary reference elements (such as `NC_017032.2`, `NC_017024.2`, and `NZ_CP104269.1`), indicating that these shorter contigs likely represent distinct plasmids or mobile genetic elements.
-* A visual dot plot was generated via `mummerplot` to map these 16 collinear blocks graphically.
+Using `nucmer`, we aligned our assembled contigs against the reference genome. The resulting `.delta` file revealed **31 distinct alignment groups** between our 12 contigs and the reference's multiple sequences (main chromosome + plasmids). 
+
+* **Main Chromosome Alignment:** The largest assembled contig mapped almost entirely and contiguously to the primary reference chromosome. The dot plot displays a prominent, continuous diagonal line for this sequence, indicating excellent synteny and a single large collinear block.
+* **Plasmid/Element Alignments:** The remaining smaller contigs successfully mapped to various secondary reference sequences. This indicates that these shorter assembled sequences likely represent distinct plasmids or mobile genetic elements associated with the genome.
+* A visual dot plot was generated via `mummerplot` to map these collinear blocks graphically, confirming both the primary genomic structure and the presence of accessory elements.
 <img width="800" height="800" alt="E745_vs_ref" src="https://github.com/user-attachments/assets/72eb3e0b-9ddf-4d1b-800e-6e81b4891534" />
 
 #### D. Dot Plot Interpretation
