@@ -105,21 +105,82 @@ QUAST metrics confirmed a highly contiguous assembly, successfully resolving the
 | **Misassemblies** | 8 |
 
 #### C. Synteny & Collinearity (MUMmer)
-Using `nucmer`, we aligned our assembled contigs against the reference genome. The resulting `.delta` file revealed **31 distinct alignment groups** between our 12 contigs and the reference's multiple sequences (main chromosome + plasmids). 
+Using `nucmer`, we aligned our assembled contigs against the reference genome. The resulting `.delta` file revealed **12 distinct alignment groups** . 
+<img width="800" height="800" alt="E745_vs_ref" src="https://github.com/user-attachments/assets/ab837c84-ab59-46f2-9448-45f92263d7c1" />
 
-* **Main Chromosome Alignment:** The largest assembled contig mapped almost entirely and contiguously to the primary reference chromosome. The dot plot displays a prominent, continuous diagonal line for this sequence, indicating excellent synteny and a single large collinear block.
-* **Plasmid/Element Alignments:** The remaining smaller contigs successfully mapped to various secondary reference sequences. This indicates that these shorter assembled sequences likely represent distinct plasmids or mobile genetic elements associated with the genome.
-* A visual dot plot was generated via `mummerplot` to map these collinear blocks graphically, confirming both the primary genomic structure and the presence of accessory elements.
-<img width="800" height="800" alt="E745_vs_ref" src="https://github.com/user-attachments/assets/72eb3e0b-9ddf-4d1b-800e-6e81b4891534" />
+# MUMmer (NUCmer) Genome Alignment Analysis
 
-#### D. Dot Plot Interpretation
-This figure compares the *de novo* PacBio genome assembly against a reference genome to assess structural consistency and overall assembly quality.
+## Reference and Query Genome Overview
 
-* **Axes** The X-axis represents reference genome segments, while the Y-axis displays the newly assembled contigs, utilizing default nomenclature typical of long-read assemblers like Canu or Flye.
-* **Purple Diagonal Alignments:** These signify primary, high-confidence regions of synteny. The presence of a long, unbroken continuous diagonal indicates that a single contig successfully captures almost the entirety of the main reference chromosome, demonstrating excellent assembly continuity. The smaller purple clusters in the corner correspond to additional replicons, such as plasmids.
-* **Light Blue Scattered Dots:** These represent secondary, multi-mapping alignments. They indicate widespread repetitive elements that map to multiple genomic locations.
+The MUMmer (NUCmer) dot plot compares the PacBio de novo assembly against the reference genome.
 
-**Conclusion:** The assembly demonstrates high quality and continuity, characterized by strong structural collinearity and minimal fragmentation. Furthermore, the mapping of highly repetitive regions underscores the distinct advantage of utilizing long-read PacBio sequencing to successfully resolve and scaffold these complex genomic structures.
+**Reference genome (REF, x-axis)**
+
+- Consists of **7 replicons**, including:
+  - 1 main chromosome
+  - 6 plasmids
+- Replicons are ordered from largest to smallest along the x-axis.
+
+**Query genome (QRY, y-axis)**
+
+- Consists of **12 contigs** generated from PacBio sequencing.
+- Contigs are ordered from largest to smallest along the y-axis.
+
+The final two numerical columns in the alignment summary represent the total sequence length (bp) of the corresponding reference and query sequences.
+
+---
+
+## Chromosome-Level Assembly: tig00000001
+
+The largest assembled contig, **tig00000001**, has a length of **2,775,940 bp**, which closely matches the reference chromosome **NZ_CP014529.1**, differing by only approximately **10.9 kb**.
+
+In the dot plot, this contig corresponds to the longest diagonal alignment spanning nearly the entire chromosome. Indicate strong collinearity between assembly and reference with no large-scale inversions, translocations and substantial chromosomal rearrangements.
+
+These results indicate that the primary chromosome has been assembled into a single highly contiguous contig with excellent structural accuracy.
+
+In addition to chromosome alignment, tig00000001 exhibits secondary alignments to plasmid **NZ_CP014535.1**. This suggests the presence of homologous sequences shared between the chromosome and plasmid.
+
+---
+
+## tig00000002
+
+The second-largest contig, **tig00000002** aligns primarily to plasmid **NZ_CP014530.1**.
+
+The close agreement in sequence length indicates that this contig represents a nearly complete reconstruction of the corresponding plasmid.
+
+Additional alignments are observed between tig00000002 and plasmid **NZ_CP014534.1**.
+
+These shared alignments likely reflect homologous regions conserved among plasmids.
+
+The overall alignment pattern supports a high-quality assembly of the major plasmid replicon.
+
+---
+
+## Small Contigs and Plasmid Replicons
+
+The remaining contigs (**tig00000003 – tig00000013**) range from approximately **7 kb to 40 kb** and primarily align to the smaller reference plasmids:
+
+- NZ_CP014531.1
+- NZ_CP014532.1
+- NZ_CP014533.1
+- NZ_CP014534.1
+- NZ_CP014535.1
+
+Several contigs, including **tig00000008** and **tig00000012**, exhibit lengths similar to their corresponding reference plasmids, suggesting near-complete plasmid assemblies.
+
+However, many smaller contigs are shorter than the full length of their reference plasmids, indicating either:
+
+- Fragmented plasmid assembly,
+- Partial plasmid recovery,
+- Or unresolved repetitive regions preventing complete circularization.
+
+A common feature observed in the alignment is that individual contigs frequently align to multiple plasmids.
+
+Consequently, these cross-alignments should not be interpreted as evidence of assembly errors but rather as reflections of genuine sequence homology among plasmid replicons.
+
+---
+
+Overall, the assembly exhibits high contiguity, strong structural accuracy, and reliable representation of both chromosomal and plasmid components, making it suitable for downstream comparative genomics and functional analyses.
 
 ##code
 ```
