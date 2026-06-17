@@ -240,9 +240,9 @@ ggplot(res_df, aes(x=log2FoldChange, y=-log10(padj), color=Significance)) +
 ggsave("Volcano_Plot.png", width=8, height=6, dpi=300)
 
 ```
-### 2. Heatmap: Sample Clustering and Expression Patterns
+### 2. Heatmap
 <img width="800" alt="Heatmap_Final_Corrected_page_1" src="https://github.com/user-attachments/assets/0d96d00e-ebec-4cb8-a0f6-beea1028a9e3" />
-
+The heatmap visualizes the relative expression levels of the top 50 DEGs across two distinct experimental conditions, with 3 biological replicate for each group. Each row represents an individual gene, and each column represents a specific sample replicate. The color gradient is based on the Z-score, which represents the normalized relative expression level of each gene across all samples.
 ## 1. High in BHI / Low in Serum  
 *(Red in BHI, Blue in Serum)*
 
