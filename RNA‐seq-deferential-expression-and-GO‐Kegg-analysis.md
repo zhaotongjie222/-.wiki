@@ -381,7 +381,92 @@ pheatmap(mat,
 ### 3. GO Enrichment: Functional Categorization
 <img width="800" alt="GO_named_page_1" src="https://github.com/user-attachments/assets/0e44fe42-55dd-468c-8c05-3b1aec6cb3f5" />
 
-The differentially expressed genes are significantly enriched in fundamental biological processes such as transmembrane transport, metabolic processing, and stress response. Structurally and molecularly, these changes are heavily concentrated in the cell wall, cell membrane, and transporter activity. This indicates a direct physical and metabolic adaptation.
+
+## Overview
+
+Gene Ontology (GO) enrichment analysis was performed on the differentially expressed genes identified between Serum and BHI.
+
+In the GO enrichment bubble plot:
+
+- **X-axis:** −log₁₀(adjusted p-value), where larger values indicate stronger enrichment significance.
+- **Bubble size:** Number of DEGs associated with a GO term.
+- **Bubble color:** Adjusted p-value (p.adj), with darker colors indicating higher statistical significance.
+
+---
+
+## 1. Cellular Component: Dominant Enrichment of Ribosome-Associated Structures
+
+The most significantly enriched GO terms belong to the **Cellular Component** category and are primarily associated with ribosome-related structures.
+
+Enriched terms include:
+
+- `ribosome`
+- `ribonucleoprotein complex`
+- `cytosolic ribosome`
+- `ribosomal subunit`
+
+- These terms exhibit the highest enrichment significance.
+- The associated gene counts are relatively large, indicating that ribosome-related genes are coordinately regulated across the genome rather than representing isolated transcriptional changes.
+- This enrichment pattern is consistent with the DEG heatmap, where multiple ribosomal protein genes are strongly upregulated in the Serum condition.
+
+Representative genes include:
+
+- `rplA`
+- `rplJ`
+- `rplK`
+- `rplL`
+
+Collectively, these observations suggest extensive activation of ribosome biogenesis under serum culture conditions.
+
+---
+
+## 2. Molecular Function: Structural Activity of Ribosomes
+
+The **Molecular Function** category shows significant enrichment of ribosome-related activities.
+
+Enriched terms include:
+
+- `structural constituent of ribosome`
+- `structural molecule activity`
+
+### Functional Interpretation
+
+These terms indicate that many of the differentially expressed genes encode proteins that serve as structural components of ribosomes.
+
+The enrichment of these molecular functions suggests that enhanced translational capacity in the Serum group is driven by increased production of ribosomal structural proteins and assembly factors.
+
+This result further supports the hypothesis that bacteria activate their protein synthesis machinery in response to the serum environment.
+
+---
+
+## 3. Biological Process: Activation of Translation and Peptide Biosynthesis
+
+The **Biological Process** category is enriched for pathways directly related to protein synthesis and metabolism.
+
+Significantly enriched terms include:
+
+- `translation`
+- `peptide biosynthetic process`
+- `peptide metabolic process`
+- `amide biosynthetic process`
+
+### Key Findings
+
+- These terms exhibit adj p-value values ranging from approximately **5 to 6**.
+- Although slightly less significant than the Cellular Component and Molecular Function categories, all remain highly significant after multiple-testing correction.
+- The enrichment of these pathways reflects increased protein production and metabolic activity in bacteria exposed to serum.
+
+These biological processes represent the functional outcome of the observed ribosomal upregulation.
+
+---
+
+## Biological Implications
+
+The GO enrichment results are highly consistent with the DEG expression patterns and collectively reveal a central transcriptional adaptation mechanism induced by serum exposure.
+
+### Conclusion
+
+The GO enrichment analysis demonstrates that serum exposure triggers a coordinated transcriptional program centered on ribosome biogenesis and protein synthesis. This response likely provides the molecular foundation required for bacterial adaptation to the nutrient availability, osmotic conditions, and immune pressures encountered within host serum.
 
 ##code
 ```
