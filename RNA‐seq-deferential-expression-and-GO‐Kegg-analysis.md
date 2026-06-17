@@ -168,15 +168,7 @@ This reflects that experiement group of human serum with nutrient restricted env
 
 ### Downregulated Genes
 
-The downregulated genes include:
-
-- Lipid and cell membrane synthesis genes:
-  - **fab family**
-- Alternative sugar metabolism genes:
-  - **fruA_5**
-  - **lacC_1**
-  - **lacS**
-
+The downregulated genes include lipid and cell membrane synthesis genes andsugar metabolism genes.
 This reflects that experiement group of BH medium with nutrient rich environment. The significant suppression of these genes in serum indicates a metabolic shift—suggesting that the bacteria may be conserving energy or relying on host-derived resources rather than maintaining costly de novo synthesis and alternative sugar scavenging pathways.
 
 Additionally, the hypothetical protein on top with many genes stacked in a straight line is probably due to very low P value, the software automatically caps it at the minimum possible value to prevent the graph from stretching to infinity. This causes annotation fail. However it still responsive to the shift between BH medium and serum.
