@@ -499,8 +499,6 @@ ggsave("GO_named.pdf", width=10, height=8)
 
 In contrast to the broad functional enrichment observed in the GO analysis, KEGG enrichment analysis identified only a single statistically significant category: **putative transposase**.
 
-This term reached an enrichment significance of approximately **4.37 on the −log₁₀ adjusted p-value scale**, corresponding to an adjusted p-value of **4.24 × 10⁻⁵**, which satisfies the significance threshold.
-
 ---
 
 ## Biological Implications
